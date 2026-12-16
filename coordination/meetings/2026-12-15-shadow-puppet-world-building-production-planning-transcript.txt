@@ -1,0 +1,3638 @@
+Meeting: Shadow Puppet World-Building and Production Planning
+Date: 2026-12-15
+Attendees: Sam Cheung, Tshari Yancey, David Smith
+Location: Zoom
+Document: Transcript
+
+13:10:48 --> 13:11:00
+David Smith: plugin so that Hermes dreams tax in like just like open one sec. It just there we go. Sorry. Hi! How are you?
+
+13:10:59 --> 13:11:02
+Tshari Yancey: Fine. How are you, Professor? I'm good.
+
+13:11:01 --> 13:11:04
+David Smith: I'm good. Oh, you're in the speakers. How fun.
+
+13:11:03 --> 13:11:05
+Tshari Yancey: Oh, wow, cool.
+
+13:11:05 --> 13:11:13
+David Smith: Yeah, I just set up a… I got a new little mixing board here, so we can do presentations tomorrow. So…
+
+13:11:13 --> 13:11:27
+David Smith: Um, yeah, so I think what we're dealing with is, uh, this is the last Tuesday before I leave, and then I will be back on the 11th, which is a Monday, January 11th.
+
+13:11:27 --> 13:11:33
+David Smith: And that's when I start sort of getting the show on the road, so to speak.
+
+13:11:27 --> 13:11:29
+Tshari Yancey: Okay.
+
+13:11:33 --> 13:11:34
+David Smith: And, um…
+
+13:11:33 --> 13:11:35
+Tshari Yancey: Um…
+
+13:11:35 --> 13:11:36
+David Smith: Okay.
+
+13:11:35 --> 13:11:42
+Tshari Yancey: So you're gonna leave Tuesday. I'm gonna see if I can come in on Monday of next week.
+
+13:11:40 --> 13:11:44
+David Smith: I'll be here Monday, Tuesday, Wednesday, Thursday.
+
+13:11:44 --> 13:11:50
+David Smith: For the next Intel school starts, and then probably I'll be there as well during that time.
+
+13:11:50 --> 13:11:52
+Tshari Yancey: Okay, um…
+
+13:11:51 --> 13:11:57
+David Smith: So, you know, it's up to your schedule, and then I'll work around what you can do or not.
+
+13:11:57 --> 13:12:12
+David Smith: Um, we do have to set up some voiceover recordings, since you are one of the brothers, I guess we need to keep your voice, unless you're… unless you want to give it to someone else, but then they have to record the entire Act 1 and Act 2.
+
+13:12:06 --> 13:12:08
+Tshari Yancey: Yeah, yeah, yeah.
+
+13:12:10 --> 13:12:14
+Tshari Yancey: Take over. Yeah.
+
+13:12:13 --> 13:12:15
+David Smith: I think you want to.
+
+13:12:14 --> 13:12:19
+Tshari Yancey: Yeah, I'm looking at my schedule. I could come in early on Monday, but I have to leave early, so…
+
+13:12:18 --> 13:12:21
+David Smith: Yeah, that's fine. I mean, what…
+
+13:12:19 --> 13:12:23
+Tshari Yancey: Like, how early can you be there on Monday?
+
+13:12:22 --> 13:12:28
+David Smith: Well, I usually will show up around 10 o'clock, because that's my… I take an 8-12 train.
+
+13:12:28 --> 13:12:29
+Tshari Yancey: Okay.
+
+13:12:28 --> 13:12:36
+David Smith: So that would probably be when that is, and then what we can do is just sort of work out how your schedule works, and then work around your schedule as well.
+
+13:12:36 --> 13:12:43
+Tshari Yancey: Okay. Tuesdays is always a go-to, it's just, um, this Tuesday was another… I got scheduled with it.
+
+13:12:41 --> 13:12:56
+David Smith: No, I get it. I mean, you know, we all have lives, and, um, so what we can do is look at Tuesdays, and then, um, we have the script. I gave the script to Sean, so that Sean can sort of do a sound effect and music effect.
+
+13:12:56 --> 13:13:03
+David Smith: type of markup, and then I'm asking him to also lead the voiceover recording sessions as well.
+
+13:13:02 --> 13:13:09
+Tshari Yancey: Okay, I'm gonna write in the chat now, because I'm still… I'm working on a second revision, because Swift wanted me to add a song.
+
+13:13:03 --> 13:13:04
+David Smith: So.
+
+13:13:08 --> 13:13:10
+David Smith: Okay.
+
+13:13:09 --> 13:13:14
+Tshari Yancey: If Sean is gonna, like, write… work on the sounds and stuff, I want him to, like…
+
+13:13:13 --> 13:13:17
+David Smith: Yeah, if it's a song, he needs to know their lyrics.
+
+13:13:16 --> 13:13:21
+Tshari Yancey: Yeah. So I'm going to — actually, I'm going to write him separately. And just, yeah, we're going to —.
+
+13:13:17 --> 13:13:19
+David Smith: Right? Well, and yeah.
+
+13:13:20 --> 13:13:28
+David Smith: Yeah, and just let them know that, and then we'll upload it to it. I like the idea of adding some songs, some music.
+
+13:13:27 --> 13:13:32
+Tshari Yancey: Yeah. Yeah, it's just like a little… I guess he wanted, like, a little number there. Um…
+
+13:13:32 --> 13:13:33
+David Smith: Okay.
+
+13:13:32 --> 13:13:34
+Tshari Yancey: Yeah, so make…
+
+13:13:33 --> 13:13:44
+David Smith: Well, we'll see if it works or not. You know, we certainly have the talent to write the music for it, and um… so, you know, we're adding another feature, which I think is great.
+
+13:13:35 --> 13:13:36
+Tshari Yancey: Yeah.
+
+13:13:38 --> 13:13:39
+Tshari Yancey: Yes.
+
+13:13:43 --> 13:13:45
+Tshari Yancey: Yeah.
+
+13:13:45 --> 13:13:50
+Tshari Yancey: and make it more like a theater theater. Well, it is a theater performance, but.
+
+13:13:50 --> 13:13:57
+David Smith: Well, adding. We're, you know, we keep… we're adding more stuff, so that, I think, is what the interesting part is, and uh…
+
+13:13:51 --> 13:13:52
+Tshari Yancey: Yes.
+
+13:13:56 --> 13:13:58
+Tshari Yancey: Exactly. Yeah.
+
+13:13:57 --> 13:14:17
+David Smith: And, uh, yeah, but at the moment here, most people are, like, focused completely on finals, uh, culmination project, you know. You were here just a short while ago. You know what the last week is like. So we're not, you know, we're really sort of achieving, uh, reaching closure for this semester, so there's really not much going on right now.
+
+13:14:05 --> 13:14:08
+Tshari Yancey: Yeah.
+
+13:14:08 --> 13:14:11
+Tshari Yancey: Yeah, that's a pretty good technique. Yeah.
+
+13:14:17 --> 13:14:19
+Tshari Yancey: Right.
+
+13:14:18 --> 13:14:32
+David Smith: Um, but we are adding a bunch of people starting in January, and then… and then working through, so I feel comfortable we'll have a nice team, and uh… yeah, I mean, that's… that's where we are. Um…
+
+13:14:27 --> 13:14:28
+Tshari Yancey: Yeah.
+
+13:14:32 --> 13:14:34
+Tshari Yancey: There's a…
+
+13:14:32 --> 13:14:35
+David Smith: Yeah, go ahead.
+
+13:14:34 --> 13:14:43
+Tshari Yancey: And then just the, um… I built the, uh, two things, and just stabilizing that and getting that up, that's pretty much… well, that's… that's my goal on Monday.
+
+13:14:39 --> 13:14:41
+David Smith: No.
+
+13:14:44 --> 13:14:47
+David Smith: Is to finish the wings.
+
+13:14:46 --> 13:14:47
+Tshari Yancey: Yeah.
+
+13:14:47 --> 13:14:48
+David Smith: Okay.
+
+13:14:47 --> 13:14:49
+Tshari Yancey: Oops, yeah.
+
+13:14:48 --> 13:15:00
+David Smith: Yeah, and then at that point, I think Nazanin is coming back, and so we want to see if her textile people can build us the… the screens, you know, stitch it out correctly, and all that kind of stuff.
+
+13:14:49 --> 13:14:50
+Tshari Yancey: Bye.
+
+13:14:59 --> 13:15:01
+Tshari Yancey: Okay.
+
+13:15:00 --> 13:15:07
+David Smith: So, um, and then we have the two side screens, which we need to figure out how that's going to work as well.
+
+13:15:07 --> 13:15:09
+Tshari Yancey: Okay.
+
+13:15:07 --> 13:15:16
+David Smith: So, you know, those are all part of that particular process. Ben is working on his… I haven't seen him for the last few weeks, but he's always…
+
+13:15:16 --> 13:15:28
+David Smith: you know, let me know that he's not coming in because he's busy. But, you know, he should have that whole, uh, organza, uh, rotating thing done, and… and so, uh, yeah.
+
+13:15:19 --> 13:15:21
+Tshari Yancey: Yes.
+
+13:15:24 --> 13:15:26
+Tshari Yancey: Okay.
+
+13:15:26 --> 13:15:27
+Tshari Yancey: Okay.
+
+13:15:29 --> 13:15:30
+Tshari Yancey: Yeah.
+
+13:15:29 --> 13:15:45
+David Smith: Uh, Gabriel, who is… well, he was right there. He was right there, right next to August. Yeah, August is pointing where he was. Um, and so we're integrating TouchDesigner into QLab so that we can do a lot of the extra shadow stuff. So that's…
+
+13:15:37 --> 13:15:39
+Tshari Yancey: Thank you.
+
+13:15:45 --> 13:16:00
+David Smith: I think the largest technology leap that we'll have is that we'll have some gesture-controlled shadows that add to what the physical shadows of the puppets are going to be, and then we can maybe rethink the sea battle, for example.
+
+13:16:00 --> 13:16:06
+Tshari Yancey: Yeah, or is it, is it gonna be like that, um.
+
+13:16:06 --> 13:16:11
+Tshari Yancey: Events where we might not even have to move the physical puppets with, like…
+
+13:16:11 --> 13:16:16
+Tshari Yancey: Physically, like, can we just do it, like, virtually? Or what?
+
+13:16:15 --> 13:16:31
+David Smith: Well, some of them we can, but I think it's interesting for this one to experiment with it, so that we have the main characters are hand puppets, but maybe extra things around them aren't, so that people can focus on only one or two things, as opposed to.
+
+13:16:24 --> 13:16:25
+Tshari Yancey: Mm-hmm.
+
+13:16:31 --> 13:16:51
+David Smith: you know, having to set this up, and then lock it, and then go over here and grab this, and now we have to add the boat, and how's the bow gonna work, and these arrows going over? You know, we can make it a lot easier by allocating some of the peripheral shadows, and then we want to take a look and see how believable it is. Do they look as if they're actual physical shadows? Because then we can.
+
+13:16:39 --> 13:16:40
+Tshari Yancey: Yeah.
+
+13:16:51 --> 13:17:03
+David Smith: We can start and trick the audience, thinking that they're all physical shadows, and then start to introduce these, and then start to go crazy, and then get to the point, hey, get to the point where we were, um…
+
+13:17:00 --> 13:17:02
+Tshari Yancey: Here.
+
+13:17:03 --> 13:17:05
+David Smith: Um…
+
+13:17:06 --> 13:17:16
+David Smith: uh… get to the point where we do something that's so obvious that it can't be done by humans. I love the idea of, for example, if we had someone changing into something else, you could put the puppet up.
+
+13:17:10 --> 13:17:12
+Tshari Yancey: Exactly.
+
+13:17:16 --> 13:17:31
+David Smith: and then you could put some shadow in front of it, and then the shadow could sort of do some weird Morphe stuff, pull it away, and you stick another one up, and then it dissipates, and, you know, the princess turned into a dragon, or whatever, whatever it is.
+
+13:17:23 --> 13:17:25
+Tshari Yancey: Yeah, then…
+
+13:17:31 --> 13:17:32
+Tshari Yancey: Okay.
+
+13:17:31 --> 13:17:46
+David Smith: You know, it could be really interesting. And so those are the kind of things that I'm interested in looking at. And then the fact is our shadows can themselves have, they don't have to be shadows because they're actually video occlusions. You know, they can have lights in them.
+
+13:17:32 --> 13:17:33
+Tshari Yancey: Yes.
+
+13:17:44 --> 13:17:45
+Tshari Yancey: Exactly.
+
+13:17:46 --> 13:17:52
+David Smith: have all sorts of stuff. We don't know, but then we get to play with that as another effect.
+
+13:17:51 --> 13:17:59
+Tshari Yancey: Right. Yeah, down the line, that's a good idea because I actually wrote for that to happen eventually.
+
+13:17:58 --> 13:18:00
+David Smith: At some point, we may have a big battle.
+
+13:18:00 --> 13:18:02
+Tshari Yancey: Yeah. Okay.
+
+13:18:00 --> 13:18:03
+David Smith: I'm just envisioning thousands of.
+
+13:18:03 --> 13:18:05
+Tshari Yancey: Here.
+
+13:18:04 --> 13:18:06
+David Smith: And at that point, maybe we just…
+
+13:18:06 --> 13:18:11
+David Smith: turn it all into virtual shadow, you know, and it just becomes crazy.
+
+13:18:08 --> 13:18:14
+Tshari Yancey: Yeah, it's, it's a tournament. Yeah, it's a, it's a, it's a tournament to.
+
+13:18:13 --> 13:18:14
+David Smith: Yeah.
+
+13:18:14 --> 13:18:16
+Tshari Yancey: Yes, everything.
+
+13:18:14 --> 13:18:19
+David Smith: At some point, though, you know, tourneys are game… are practice for war.
+
+13:18:19 --> 13:18:20
+Tshari Yancey: Yeah. Yep.
+
+13:18:19 --> 13:18:31
+David Smith: I would imagine at some point we need the war, because now it's existential, right? The war, our people could be destroyed. The tourney, we may not win the trophy, but we're walking away from it.
+
+13:18:22 --> 13:18:23
+Tshari Yancey: Yes.
+
+13:18:24 --> 13:18:26
+Tshari Yancey: That weekend.
+
+13:18:30 --> 13:18:32
+Tshari Yancey: Exactly.
+
+13:18:31 --> 13:18:41
+David Smith: I mean, unless you don't, 'cause you know, oh, I got hit in the face with an arrow. But you know, that's what I'm thinking is like the.
+
+13:18:32 --> 13:18:35
+Tshari Yancey: Yeah, right.
+
+13:18:35 --> 13:18:37
+Tshari Yancey: Yeah.
+
+13:18:41 --> 13:18:56
+David Smith: the end battle of all times, or, you know, something… something that is… is… is sort of the huge… I mean, let's look at the Mahabharata. I mean, there… there are these epic battles that go on in… in… in the material, so…
+
+13:18:45 --> 13:18:46
+Tshari Yancey: Okay.
+
+13:18:48 --> 13:18:50
+Tshari Yancey: I can think about, yeah…
+
+13:18:50 --> 13:18:51
+Tshari Yancey: Okay.
+
+13:18:55 --> 13:18:57
+Tshari Yancey: Exactly.
+
+13:18:56 --> 13:18:58
+David Smith: There he is, see?
+
+13:18:57 --> 13:19:05
+Tshari Yancey: Gay. You got it. Gay thing is.
+
+13:18:58 --> 13:18:59
+David Smith: There he is.
+
+13:18:59 --> 13:19:01
+David Smith: Yep.
+
+13:19:01 --> 13:19:06
+David Smith: So he's going to be our shadow master, our virtual virtual shadow master.
+
+13:19:06 --> 13:19:07
+Tshari Yancey: Okay.
+
+13:19:07 --> 13:19:13
+Tshari Yancey: Um, yeah, think, think about, like, the Avengers, you know? Like, it's, it's all coming to it like that.
+
+13:19:07 --> 13:19:09
+David Smith: So…
+
+13:19:12 --> 13:19:19
+David Smith: It has to, it has to, right? There has to be some existential, epic, climactic…
+
+13:19:13 --> 13:19:15
+Tshari Yancey: Exactly.
+
+13:19:19 --> 13:19:21
+David Smith: thing, whatever that is.
+
+13:19:20 --> 13:19:22
+Tshari Yancey: Exactly, yeah.
+
+13:19:21 --> 13:19:26
+David Smith: And it doesn't have to be for another five, six, seven acts, but…
+
+13:19:26 --> 13:19:29
+David Smith: You know, we're getting up on 40 minutes, aren't we?
+
+13:19:29 --> 13:19:33
+Tshari Yancey: Yeah, it's it's becoming longer.
+
+13:19:32 --> 13:19:35
+David Smith: That's a third of a movie.
+
+13:19:35 --> 13:19:36
+Tshari Yancey: Yeah?
+
+13:19:35 --> 13:19:41
+David Smith: We're a third of the way to a movie-length production, so just to put that in perspective.
+
+13:19:37 --> 13:19:39
+Tshari Yancey: Yeah.
+
+13:19:39 --> 13:19:41
+Tshari Yancey: Okay.
+
+13:19:41 --> 13:19:52
+David Smith: You know, is that we're starting to develop some critical mass. And then, of course, I want to go back and, you know, we're not changing the way that we did the first act or the second act, but we might want to clean it up a little bit.
+
+13:19:41 --> 13:19:43
+Tshari Yancey: Good.
+
+13:19:45 --> 13:19:46
+Tshari Yancey: Yeah, I mean…
+
+13:19:52 --> 13:19:54
+Tshari Yancey: Yeah, yeah.
+
+13:19:52 --> 13:19:57
+David Smith: You know, so it's that kind of stuff. But the bulk of the activity will be on Act 3.
+
+13:19:57 --> 13:19:59
+Tshari Yancey: Thank you.
+
+13:19:58 --> 13:20:01
+David Smith: Because worst case, we can just run active.
+
+13:19:59 --> 13:20:06
+Tshari Yancey: So wait, we're not going back to like how we always do. We'll start with act one, act two, and act three.
+
+13:20:05 --> 13:20:08
+David Smith: No, no, we will, but they're already done.
+
+13:20:08 --> 13:20:10
+Tshari Yancey: Okay, yeah, yeah, yeah.
+
+13:20:08 --> 13:20:26
+David Smith: Right, it's just a matter of re-practicing, but we don't have to build the backgrounds, we don't have to build the voiceover, we have the music, so it's a matter of extending it into Act 3, and then that's where the bulk of our efforts are going to lie in making Act 3 really beautiful.
+
+13:20:17 --> 13:20:18
+Tshari Yancey: Right.
+
+13:20:27 --> 13:20:28
+Tshari Yancey: Yeah, that is true.
+
+13:20:27 --> 13:20:42
+David Smith: Or ugly or powerful or horrible or whatever, whatever the emotion is that we want to give the people for that particular scene. And this is, you know, it's a very interesting transitional period because this is really where they grow up almost, right?
+
+13:20:30 --> 13:20:31
+Tshari Yancey: Okay.
+
+13:20:42 --> 13:20:44
+Tshari Yancey: Yeah. Yeah.
+
+13:20:43 --> 13:20:44
+David Smith: I mean, they…
+
+13:20:44 --> 13:20:48
+Tshari Yancey: They're they're becoming. They're out in the real world. They're becoming.
+
+13:20:44 --> 13:20:45
+David Smith: Hit the beat.
+
+13:20:47 --> 13:20:48
+David Smith: Yeah. Okay.
+
+13:20:48 --> 13:20:50
+Tshari Yancey: the National Archers, so.
+
+13:20:49 --> 13:21:03
+David Smith: Yeah. I mean, clearly they have talent, because he hit the bird first shot, and Dromacharius said, oh, you know, that was impossible. Even I, I don't… even I couldn't hit it on the first time, or whatever he said.
+
+13:20:54 --> 13:20:56
+Tshari Yancey: Exactly.
+
+13:21:02 --> 13:21:05
+Tshari Yancey: Yeah. Yeah.
+
+13:21:03 --> 13:21:13
+David Smith: So, and then, does Dromacharia become their friend at some point, or is he always sort of this aloof person, or is, like, did they win him over, or what's your thinking about this guy?
+
+13:21:09 --> 13:21:11
+Tshari Yancey: Oh!
+
+13:21:12 --> 13:21:20
+Tshari Yancey: Yeah, eventually, yeah, I think it's building up to that, like, becomes the strict master to, like, actually really…
+
+13:21:18 --> 13:21:19
+David Smith: Oh.
+
+13:21:20 --> 13:21:23
+Tshari Yancey: father-like mentor.
+
+13:21:22 --> 13:21:25
+David Smith: Yeah. And that, yeah.
+
+13:21:23 --> 13:21:26
+Tshari Yancey: Now you just gave me more ideas that I'm —.
+
+13:21:25 --> 13:21:31
+David Smith: Well, that's what, that's what we do, we beat things up. But also, you know, there, there, there are these tropes of, like.
+
+13:21:26 --> 13:21:29
+Tshari Yancey: Okay.
+
+13:21:31 --> 13:21:35
+David Smith: Now the master becomes the student.
+
+13:21:35 --> 13:21:40
+David Smith: Like, you know, Kunta, Karni Kunta, who's the younger brother.
+
+13:21:35 --> 13:21:37
+Tshari Yancey: There.
+
+13:21:39 --> 13:21:40
+Tshari Yancey: Um…
+
+13:21:40 --> 13:21:42
+Tshari Yancey: Karna.
+
+13:21:41 --> 13:21:50
+David Smith: Karna. So, yeah, so Karna eventually gets to the point where he can do stuff that Dromachariad can't even imagine.
+
+13:21:42 --> 13:21:44
+Tshari Yancey: It's up to you. Yeah.
+
+13:21:48 --> 13:21:50
+Tshari Yancey: Okay.
+
+13:21:50 --> 13:21:51
+Tshari Yancey: Yeah.
+
+13:21:50 --> 13:21:57
+David Smith: And then Dronacharya has to sort of learn from him, right? Now the master becomes a student. It's a trope.
+
+13:21:57 --> 13:22:13
+David Smith: You know, as someone grows up, it's like Lion King, actually, when you think about Lion King, right? The circle of life that, you know, this generation eventually ages, and the next generation replaces, and so, you know, this is the cycle, and um…
+
+13:21:57 --> 13:21:59
+Tshari Yancey: Yeah.
+
+13:22:13 --> 13:22:17
+David Smith: But, you know, it's your piece. I don't want to do anything except give you ideas to…
+
+13:22:17 --> 13:22:22
+Tshari Yancey: And you said Lion King, and I'm thinking about, like, a death in the…
+
+13:22:17 --> 13:22:19
+David Smith: That's all I can tell you.
+
+13:22:22 --> 13:22:23
+David Smith: Good time.
+
+13:22:22 --> 13:22:28
+Tshari Yancey: in the story now, so I'm not gonna ruin it. I'm not gonna ruin it, but yeah, yeah.
+
+13:22:25 --> 13:22:37
+David Smith: Well, yeah, I mean, you know, you… it's… we need to keep the comic parts, that helps, but you're also telling a serious story. You know, the balance…
+
+13:22:29 --> 13:22:30
+Tshari Yancey: Yeah.
+
+13:22:32 --> 13:22:34
+Tshari Yancey: Yeah.
+
+13:22:35 --> 13:22:42
+Tshari Yancey: Yeah. So I want to, right, I want to give it a dramatic thing and like, yeah, like, hmm, who do I want to kill off, you know? Like, that's…
+
+13:22:40 --> 13:22:41
+David Smith: Yep.
+
+13:22:41 --> 13:22:53
+David Smith: Well, and this is important, I learned this from J.J. Martin. If you don't… if you don't kill someone off that people care about, then it doesn't mean anything. You know, you have to… you have to take a character that…
+
+13:22:43 --> 13:22:45
+Tshari Yancey: Okay.
+
+13:22:50 --> 13:22:51
+Tshari Yancey: Okay.
+
+13:22:53 --> 13:23:04
+David Smith: that just pisses the audience off, that, why the hell did they kill this person? That was my favorite person! You know, if there's no connection, then it's a spear-chucker, right? Like, you go to… you know, when…
+
+13:22:59 --> 13:23:00
+Tshari Yancey: Yeah.
+
+13:23:02 --> 13:23:03
+Tshari Yancey: Go ahead.
+
+13:23:04 --> 13:23:16
+David Smith: in Star Wars, I'm old, so I'm using, uh, Star Trek, is whenever they beam down onto the alien landscape, there are always, like, two security people that go with them, and you know those are the two that are gonna die.
+
+13:23:13 --> 13:23:15
+Tshari Yancey: Yeah, yeah.
+
+13:23:16 --> 13:23:17
+Tshari Yancey: Yeah, of course.
+
+13:23:16 --> 13:23:31
+David Smith: Right? You know, Spock is gonna get away, Kirk is gonna get away, McCoy's gonna get away, whoever. But, you know, these are the two security guys, they're the ones that are gonna be killed by the aliens immediately, and they don't even have a voice. And who cares, right? They're spear carriers. It's just like, oh.
+
+13:23:28 --> 13:23:29
+Tshari Yancey: Oh, yeah.
+
+13:23:31 --> 13:23:33
+Tshari Yancey: In fact…
+
+13:23:31 --> 13:23:41
+David Smith: But if it was like the son of Kirk that you'd met over many, many chapters and you became quite fond of them and they died, now that means something.
+
+13:23:40 --> 13:23:46
+Tshari Yancey: Then it's like, wow, what is the point? Or what are you getting at here? Yeah.
+
+13:23:45 --> 13:23:53
+David Smith: Yeah, yeah, yeah. And also that's the part that makes it powerful. And anyway, you know.
+
+13:23:49 --> 13:23:51
+Tshari Yancey: Yeah.
+
+13:23:52 --> 13:23:56
+Tshari Yancey: But yeah, down line, down line, definitely.
+
+13:23:55 --> 13:24:02
+David Smith: Down the line, yeah, I know you already have Act 3. It's not happening. They're still in camp, right? They're at archery camp, so…
+
+13:23:57 --> 13:23:58
+Tshari Yancey: Yeah.
+
+13:23:59 --> 13:24:06
+Tshari Yancey: Yeah, no, yeah, it's already… well, technically, a lot of it is still, like, I've wrote a lot of the…
+
+13:24:06 --> 13:24:10
+Tshari Yancey: of the plots of like what's going to happen.
+
+13:24:10 --> 13:24:16
+Tshari Yancey: in Act 2, when I was writing Act 2, so it's there, it's just…
+
+13:24:14 --> 13:24:18
+David Smith: Yeah, yeah, yeah, yeah. You know, I mean, you're in act three now. You have an act three.
+
+13:24:17 --> 13:24:21
+Tshari Yancey: Yeah, yeah, yeah. And then, yeah.
+
+13:24:18 --> 13:24:23
+David Smith: So I'm not suggesting we change that.
+
+13:24:22 --> 13:24:31
+Tshari Yancey: Yeah, no, no, no, no, I'm just saying, like, there's more that I can just, like, go back to and just, like, write an Act 4 right now, and 5, and 6, like…
+
+13:24:23 --> 13:24:25
+David Smith: Yes.
+
+13:24:30 --> 13:24:33
+David Smith: Yeah, you already sort of know the arc.
+
+13:24:32 --> 13:24:33
+Tshari Yancey: Yeah, yeah, yeah.
+
+13:24:33 --> 13:24:48
+David Smith: Yeah. And something else we can do when you, if you want to think about it, is that we can do like a fast forward type thing. So if you wanted to say like the three months of training and we had some little montage with archers going up and shooting and it's not being acted.
+
+13:24:48 --> 13:24:59
+David Smith: Um, but it's… it's going through, you know, oh, 3 months passed, and now… now we're 3 months later, and here we are, and we get a little bit of a story, and that could all be virtual, or we could have, you know, some parts…
+
+13:24:54 --> 13:24:55
+Tshari Yancey: Yep.
+
+13:24:59 --> 13:25:03
+David Smith: I mean, there are a lot of ways of approaching it.
+
+13:25:02 --> 13:25:08
+Tshari Yancey: What about, like, a jump scene? Um, I just watched it with something. They're, like, jumping in the future.
+
+13:25:08 --> 13:25:19
+Tshari Yancey: Um, it was somebody, they're an adult, but then, like, for the first 5 minutes, they show a preview, and then, like, it changes, switches back. Then the rest of the movie is just, like.
+
+13:25:09 --> 13:25:10
+David Smith: You should.
+
+13:25:17 --> 13:25:18
+David Smith: Mm-hmm.
+
+13:25:19 --> 13:25:27
+Tshari Yancey: Like that, like, what is that first five minutes of Carna being an adult? Like, why is he walking in the desert by himself? And, you know, something like that.
+
+13:25:26 --> 13:25:38
+David Smith: Yeah, yeah, so you're doing something that is evocative, interesting, but the questions aren't answered. Like you said, why is he in the desert, right? I mean, here he is in the desert.
+
+13:25:33 --> 13:25:35
+Tshari Yancey: Exactly.
+
+13:25:35 --> 13:25:37
+Tshari Yancey: Yes.
+
+13:25:38 --> 13:25:43
+David Smith: And maybe we know it's been 3 or 4 days because he's squeezing his last, uh…
+
+13:25:43 --> 13:25:46
+David Smith: I guess, does he still have marshmallow?
+
+13:25:46 --> 13:25:50
+Tshari Yancey: Yeah. Yeah. Yeah. To give you, like, yeah.
+
+13:25:47 --> 13:25:51
+David Smith: Okay. Marshmallow has to keep showing up every once in a while, you know?
+
+13:25:50 --> 13:25:55
+Tshari Yancey: exactly he could look like Mad Max and still have marshmallows so yeah yeah so.
+
+13:25:54 --> 13:26:05
+David Smith: Yeah, he's got a little guy on the backpack, or, you know, every once in a while it's like, oh, we're sad and it's wet and raining, what do you think, Marshmello? You know, because you… I mean, Mars.
+
+13:25:55 --> 13:25:58
+Tshari Yancey: Yeah, yeah, yeah.
+
+13:26:01 --> 13:26:02
+Tshari Yancey: Yes.
+
+13:26:04 --> 13:26:06
+Tshari Yancey: Yeah, yeah, yeah.
+
+13:26:05 --> 13:26:13
+David Smith: I, you know, I mean, clearly, if you wouldn't leave on pain of death because you can't find Marshmallow, then, you know, there's something…
+
+13:26:12 --> 13:26:20
+Tshari Yancey: Exactly. Yeah. Yeah. There's still the thing, the conspiracy around their mom and then a princess.
+
+13:26:13 --> 13:26:14
+David Smith: Useful there.
+
+13:26:14 --> 13:26:15
+David Smith: Anyway…
+
+13:26:20 --> 13:26:22
+Tshari Yancey: Umm.
+
+13:26:22 --> 13:26:29
+Tshari Yancey: possibly being their sibling, I don't want to give that up, but I think you guys know, the princess is their sibling, but yeah.
+
+13:26:25 --> 13:26:26
+David Smith: Mm-hmm.
+
+13:26:26 --> 13:26:27
+David Smith: Really.
+
+13:26:27 --> 13:26:30
+David Smith: Of course we know. They both have the same mark.
+
+13:26:29 --> 13:26:34
+Tshari Yancey: Yeah. Yeah, yeah, yeah. So. Yeah. Yeah.
+
+13:26:30 --> 13:26:36
+David Smith: It's a trope. It's… but, you know, you could switch it, because what you could do…
+
+13:26:36 --> 13:26:43
+David Smith: I'm just giving you this as an out, is that you lead people in that direction, but then you find out later that, um…
+
+13:26:38 --> 13:26:39
+Tshari Yancey: Okay.
+
+13:26:43 --> 13:26:45
+David Smith: Uh, that Karna…
+
+13:26:45 --> 13:26:48
+David Smith: It was tattooed on him.
+
+13:26:47 --> 13:26:51
+Tshari Yancey: Yeah. Yay.
+
+13:26:48 --> 13:26:58
+David Smith: You know what I'm saying? I mean, like, like, you set the audience to go in this direction, and then all of a sudden, oh, no, she's not at all. How could you even think that? You know?
+
+13:26:52 --> 13:26:54
+Tshari Yancey: Yes.
+
+13:26:56 --> 13:27:03
+Tshari Yancey: You're right. Like, what? Like, and the audience will come like, are you serious? Like, yeah. Yeah.
+
+13:26:59 --> 13:27:01
+David Smith: Yeah.
+
+13:27:01 --> 13:27:13
+David Smith: But I mean, there's so many of these tropes of the pauper and the prince, you know, the long lost siblings, the royalty that, you know, was thrown out with the bathwater and then grew up.
+
+13:27:05 --> 13:27:07
+Tshari Yancey: Yeah.
+
+13:27:13 --> 13:27:23
+David Smith: you know, a Moses, right? That's the Moses story. Moses was raised, uh, was, was, uh, was put in a basket and floated away.
+
+13:27:13 --> 13:27:15
+Tshari Yancey: Exactly.
+
+13:27:15 --> 13:27:17
+Tshari Yancey: Yeah?
+
+13:27:23 --> 13:27:36
+David Smith: because they were going to kill all the boys or whatever, I can't remember the story, and then, you know, he was found by royalty and then raised not as who he was. And then when he found out, then, you know, the whole Red Sea and all that kind of stuff. Anyway, blah blah blah.
+
+13:27:25 --> 13:27:27
+Tshari Yancey: Yes.
+
+13:27:35 --> 13:27:37
+Tshari Yancey: That is true, yeah.
+
+13:27:36 --> 13:27:44
+David Smith: So we find, you know, what we always want to do, and I think I'm going to push this on you as well, is to sort of document.
+
+13:27:44 --> 13:28:01
+David Smith: where you got your different ideas, plots, or stories from. I know you pulled from Upanishad, Mahabharata, but it's very useful to be able to have that very specific list so we can say, you know, we go back and look, here's Shiva, or, you know, I don't know what you pulled from, Ganesh.
+
+13:28:00 --> 13:28:02
+Tshari Yancey: Okay.
+
+13:28:01 --> 13:28:06
+David Smith: I mean, I know there's that kind of stuff.
+
+13:28:02 --> 13:28:03
+Tshari Yancey: Yep.
+
+13:28:04 --> 13:28:13
+Tshari Yancey: I definitely have to, it's all in my Google Drive and just, it's been two years later, you wouldn't think, but yeah.
+
+13:28:06 --> 13:28:07
+David Smith: Oh.
+
+13:28:11 --> 13:28:12
+David Smith: Yeah. Okay.
+
+13:28:13 --> 13:28:19
+Tshari Yancey: Yeah, like, I… oh my god. I'm gonna say I don't remember the stories, but, um…
+
+13:28:18 --> 13:28:21
+David Smith: So this is what I would do, you know, put them all in one folder.
+
+13:28:21 --> 13:28:23
+Tshari Yancey: Mm-hmm.
+
+13:28:21 --> 13:28:25
+David Smith: Um, in Google Drive. Do you have Gemini?
+
+13:28:26 --> 13:28:30
+Tshari Yancey: No. Well, I mean, isn't Gemini part of Google?
+
+13:28:29 --> 13:28:45
+David Smith: It is, and there's a free version, but if you pay a little bit more for a month or something, you can say, go in, clean it up, give me all the synopses, what's going on, you know, make a list, what are the documents and what's in it, what are the sources, and you can sort of use that to.
+
+13:28:45 --> 13:28:53
+David Smith: help jumpstart your, sort of, the research and the background, because I really want to connect this to the UNESCO project.
+
+13:28:53 --> 13:29:09
+David Smith: And… which we are, I mean, the Shadow Puppet is the first of our UNESCO projects, but that means our story has to connect to UNESCO, and that means we have to… it's like almost a scholarly paper that you would say, you know, um, exploiting the Upanishad and Mahabharata.
+
+13:29:06 --> 13:29:07
+Tshari Yancey: Okay.
+
+13:29:09 --> 13:29:28
+David Smith: to generate a modern shadow puppet. And then, you know, these are the process, these are the tales that we pulled from, and these are how we reconnected them. And you're not worrying about spoiler alert or anything, this is a more scholarly type of a paper, but I think it's an important paper, and it certainly maps into the whole larger UNESCO.
+
+13:29:28 --> 13:29:30
+David Smith: So…
+
+13:29:28 --> 13:29:34
+Tshari Yancey: Right, because it's gen… right, yeah, like, you guys know, so it's not like a…
+
+13:29:33 --> 13:29:35
+David Smith: Okay.
+
+13:29:34 --> 13:29:37
+Tshari Yancey: You know, presenting this research paper to.
+
+13:29:39 --> 13:29:43
+David Smith: Well, I mean, even if it is, because the idea is, um…
+
+13:29:44 --> 13:29:48
+David Smith: This is analysis and dramaturgy.
+
+13:29:48 --> 13:29:49
+Tshari Yancey: Yep.
+
+13:29:48 --> 13:30:01
+David Smith: You know, so it's a… it's a… it's a… it's stepped… an accepted tradition in theater is that if you have a theatrical piece, there's a body of research. You know, say you did something about the Underground Railroad.
+
+13:30:01 --> 13:30:04
+David Smith: You're going to have a large amount of.
+
+13:30:04 --> 13:30:12
+David Smith: Primary historical sources, books, interviews, et cetera, et cetera, et cetera, that inform you as a playwright.
+
+13:30:12 --> 13:30:13
+David Smith: And it's…
+
+13:30:13 --> 13:30:22
+David Smith: important to sort of keep this as your inspirational focus. And then we can pull a paper out and we can look to get it published.
+
+13:30:19 --> 13:30:20
+Tshari Yancey: Right, yeah.
+
+13:30:23 --> 13:30:25
+David Smith: And get yourself a publication.
+
+13:30:23 --> 13:30:24
+Tshari Yancey: Okay.
+
+13:30:25 --> 13:30:27
+Tshari Yancey: Indeed.
+
+13:30:26 --> 13:30:28
+David Smith: Okay.
+
+13:30:27 --> 13:30:30
+Tshari Yancey: Gabe is creeping behind you.
+
+13:30:29 --> 13:30:36
+David Smith: Uh, you know what you should do? He wasn't creeping, I could see him. Um, you should create…
+
+13:30:36 --> 13:30:40
+David Smith: Who are the main characters? They're the brothers, right? Yeah.
+
+13:30:39 --> 13:30:40
+Tshari Yancey: Yeah.
+
+13:30:40 --> 13:30:58
+David Smith: Kunti and Karna. Create an analog for them, and have… introduce us… maybe it's a prequel, and then we see who the heroes were supposed to be, like, the heroes before them, and then maybe the heroes before them got, like, super messed up. They got, like, Captain Pike-ified.
+
+13:30:58 --> 13:31:07
+David Smith: You know that guy? Yes, I know, Christopher Pike. He was the… he was the first… uh, he was James T. Kirk in the pilot. Yeah.
+
+13:30:59 --> 13:31:00
+Tshari Yancey: Yeah.
+
+13:31:07 --> 13:31:16
+David Smith: And then he got all messed up. Yeah, but he didn't get messed up in the pilot. We come back later. We actually get rid of Pike.
+
+13:31:16 --> 13:31:31
+David Smith: and put Kirk in for Episode 1, and then Pike comes back later in the later Star Trek, before he gets… Yeah, in the New Frontier or something? I can't remember the names. But that's a good… you should analog it in prequel.
+
+13:31:31 --> 13:31:33
+David Smith: Give us more characters.
+
+13:31:32 --> 13:31:33
+Tshari Yancey: Here.
+
+13:31:33 --> 13:31:43
+Tshari Yancey: Like, that's… yeah, like, and it's… and it's there, it's just… it's just all over the place. Like, when we had, um, World Anvil and things like that, I think I mostly put a lot…
+
+13:31:41 --> 13:31:57
+David Smith: We still have it. I'm still paying for World Anvil. But that's the idea is that we are living in a fictive universe. And that means that the universe doesn't end at the edge of the story. The universe goes on.
+
+13:31:47 --> 13:31:48
+Tshari Yancey: Oh.
+
+13:31:57 --> 13:32:11
+David Smith: And we need to embed it. So, I'm speaking with some people that want to get into more of the narrative idea, and, uh, you know, helping to build this more fictive world, recognizing that we have.
+
+13:32:11 --> 13:32:12
+David Smith: Um…
+
+13:32:12 --> 13:32:28
+David Smith: That we have moments that are that are canonic. These plays are canonic. These plays actually happened. They're not allowed to change any of the premises, anything that is already part of the part of this particular reality, but we do need to know.
+
+13:32:28 --> 13:32:36
+David Smith: You know, what's the continent it's on? What's the country that's right next to it? You know, what happened in this country? How did it form?
+
+13:32:36 --> 13:32:38
+Tshari Yancey: Yeah. Okay.
+
+13:32:36 --> 13:32:41
+David Smith: Who are their major heroes, you know? And what are the applications?
+
+13:32:40 --> 13:32:45
+Tshari Yancey: Okay, I did, okay, I did find, um, like, I went back to 2024.
+
+13:32:41 --> 13:32:42
+David Smith: don't care.
+
+13:32:43 --> 13:32:57
+David Smith: Yes. This tale needs to have a reason that it exists, because a tale is inherently something with a purpose that the culture has brought forward to tell a story and tell a meaning. So what are the implications that this.
+
+13:32:57 --> 13:33:13
+David Smith: particular story is sharing, and why is that important for the people of this world in the future to know about? And then also, how does this tie to the original underlying mythology that we're pulling from, right? Where did this part of this tale come from?
+
+13:33:13 --> 13:33:19
+David Smith: in terms of the existing mythos of the Earth. So, anyway…
+
+13:33:19 --> 13:33:27
+David Smith: The job never ends. It goes on and on and on. So it's just a matter of deciding which direction we want to go in.
+
+13:33:21 --> 13:33:22
+Tshari Yancey: Yep.
+
+13:33:23 --> 13:33:24
+Tshari Yancey: Right.
+
+13:33:27 --> 13:33:29
+David Smith: And we also want to talk about merch.
+
+13:33:30 --> 13:33:33
+Tshari Yancey: Yes. Uh, like…
+
+13:33:33 --> 13:33:36
+Tshari Yancey: Merge, I do.
+
+13:33:36 --> 13:33:38
+Tshari Yancey: Well, um…
+
+13:33:38 --> 13:33:41
+Tshari Yancey: It's just the only issues, like…
+
+13:33:43 --> 13:33:47
+Tshari Yancey: The AI? I don't know, like, are we gonna, like, put…
+
+13:33:48 --> 13:33:52
+Tshari Yancey: AI designs on it, or can… can…
+
+13:33:50 --> 13:34:00
+David Smith: I don't know. That's the question is, do we want merch? So, I know that Sam's hot on it, and we're at the idea of little puppet kits of…
+
+13:33:55 --> 13:33:56
+Tshari Yancey: Here.
+
+13:33:59 --> 13:34:07
+Tshari Yancey: Yeah, that part of merch, yeah. I'm thinking t-shirts, but yeah. No, yeah, Sam's, yeah, Sam's thinking of merch, yeah. I agree.
+
+13:34:00 --> 13:34:01
+David Smith: Things like that.
+
+13:34:01 --> 13:34:03
+David Smith: Yeah. Okay.
+
+13:34:06 --> 13:34:07
+David Smith: Yeah.
+
+13:34:07 --> 13:34:11
+Tshari Yancey: I think little hand puppets would definitely be a part.
+
+13:34:10 --> 13:34:17
+David Smith: They could be fun, or yeah, these kits. So, anyway, those are other things that we want to talk about.
+
+13:34:17 --> 13:34:21
+David Smith: And then, you know, little pins, buttons, badges, hats, I don't know.
+
+13:34:20 --> 13:34:23
+Tshari Yancey: Yeah, yeah.
+
+13:34:21 --> 13:34:24
+David Smith: But that's down the road.
+
+13:34:25 --> 13:34:33
+Tshari Yancey: But, um, I did find, um, like I said, everything is in the Google Docs. Like, I found what I fleshed out for, like, what the world is and things like that.
+
+13:34:32 --> 13:34:33
+David Smith: Mm-hmm.
+
+13:34:33 --> 13:34:36
+Tshari Yancey: Um, I'm just… should I just link…
+
+13:34:36 --> 13:34:41
+Tshari Yancey: The World Anvil… World Anvil Plays page is already linked to the GitHub.
+
+13:34:41 --> 13:34:43
+Tshari Yancey: Um, okay.
+
+13:34:43 --> 13:34:46
+Tshari Yancey: I could link our… the Google Doc as well.
+
+13:34:46 --> 13:34:48
+Tshari Yancey: The GitHub.
+
+13:34:47 --> 13:34:52
+David Smith: Anything should go to GitHub and with a link.
+
+13:34:52 --> 13:35:03
+David Smith: And then, if it's a… if it's living… if it's a living document, then we keep it in Google. But once it's, like, locked down, like, you know, we… we already have a Spring 2025 Act 2.
+
+13:35:03 --> 13:35:05
+David Smith: That's not going to change.
+
+13:35:05 --> 13:35:13
+David Smith: Because it's Spring 2025, Act 2. That can be locked into a PDF and then put into the file, because we're not going to change it.
+
+13:35:13 --> 13:35:14
+Tshari Yancey: Yeah.
+
+13:35:13 --> 13:35:20
+David Smith: Research, things like that, we can discuss how that and where that should live.
+
+13:35:20 --> 13:35:22
+David Smith: Um…
+
+13:35:22 --> 13:35:26
+David Smith: So I think… but I think the important thing right now, Tushari, is, like.
+
+13:35:26 --> 13:35:27
+David Smith: Start…
+
+13:35:27 --> 13:35:33
+David Smith: finding all these things that are all over the place and put them into a single location, right?
+
+13:35:32 --> 13:35:34
+Tshari Yancey: Okay, yeah.
+
+13:35:33 --> 13:35:40
+David Smith: You know, if you have stuff all over Google. So you can do searches, uh, internal searches. I think Google supports searching internal.
+
+13:35:42 --> 13:35:46
+Tshari Yancey: Okay, I'm going to, um… I'm logging into GitHub right now.
+
+13:35:46 --> 13:35:47
+David Smith: Okay.
+
+13:35:46 --> 13:35:49
+Tshari Yancey: Um, I'm…
+
+13:35:49 --> 13:35:53
+Tshari Yancey: What I wanted to ask, though, should I just…
+
+13:35:53 --> 13:35:59
+Tshari Yancey: Create a new repository of, like… is there already a repository of, like.
+
+13:35:55 --> 13:35:56
+David Smith: Okay, good.
+
+13:35:58 --> 13:36:00
+David Smith: Babe, who's babe?
+
+13:35:59 --> 13:36:01
+Tshari Yancey: Um, the world of…
+
+13:36:01 --> 13:36:03
+David Smith: Gabriel, wow.
+
+13:36:02 --> 13:36:04
+Tshari Yancey: The Archer's Journey.
+
+13:36:03 --> 13:36:04
+David Smith: Say it again.
+
+13:36:04 --> 13:36:06
+David Smith: Um…
+
+13:36:07 --> 13:36:11
+David Smith: Well, let me bring up the repos.
+
+13:36:12 --> 13:36:16
+David Smith: Let me just share my screen.
+
+13:36:13 --> 13:36:16
+Tshari Yancey: But there's still a lot to repay.
+
+13:36:16 --> 13:36:19
+Tshari Yancey: I'll just start by pulling.
+
+13:36:18 --> 13:36:22
+David Smith: Let me go up, build a new one.
+
+13:36:22 --> 13:36:23
+David Smith: That's.
+
+13:36:24 --> 13:36:25
+David Smith: And…
+
+13:36:25 --> 13:36:27
+David Smith: Go to.
+
+13:36:29 --> 13:36:31
+David Smith: Um, okay.
+
+13:36:31 --> 13:36:37
+David Smith: I want to go to Chi. Okay, so here's the home, right? This is the… this is the org.
+
+13:36:37 --> 13:36:42
+David Smith: And the main meta projects, we have Shadow Puppet.
+
+13:36:42 --> 13:36:48
+David Smith: Uh, theater, but Shadow Puppet Theater is a part of Shadow Puppet.
+
+13:36:48 --> 13:36:50
+Tshari Yancey: Generic, yeah.
+
+13:36:49 --> 13:36:52
+David Smith: And this is the world.
+
+13:36:50 --> 13:36:55
+Tshari Yancey: And we can have, like, blended shadow puppet story or something like that.
+
+13:36:54 --> 13:36:56
+David Smith: Yep. Yep.
+
+13:36:56 --> 13:37:10
+David Smith: So, world building, multimodal creation, and I would say if we're starting to develop… I need to do a little community here, because I would reorganize these. These are… these were when we first started, and so each of these… well, look, there's you.
+
+13:37:10 --> 13:37:11
+Tshari Yancey: Yeah.
+
+13:37:11 --> 13:37:17
+David Smith: Oh, ignore. Okay. Anyway, so, but this is, this is the stuff.
+
+13:37:17 --> 13:37:20
+David Smith: That is about the world.
+
+13:37:21 --> 13:37:24
+David Smith: Not about the theater.
+
+13:37:22 --> 13:37:27
+Tshari Yancey: Yeah, because John was helping me work on it too. So yeah, it's…
+
+13:37:25 --> 13:37:42
+David Smith: Yeah, yeah, yeah, yeah. So anyway, so this is the area that you can start to put a stories or things like that. We do want to think about what the outside facing is for that, what the public facing is. And that's why I was thinking World Anvil would work.
+
+13:37:42 --> 13:37:44
+David Smith: But it's…
+
+13:37:44 --> 13:37:55
+David Smith: But we would need to set up some set of structures and things, because it's pretty freeform. It's… it's a wide open environment, and so you can… you can set it up in many different ways.
+
+13:37:55 --> 13:38:00
+Tshari Yancey: Yeah. No, you did give me something. It's an issue here.
+
+13:37:55 --> 13:37:56
+David Smith: uh…
+
+13:37:56 --> 13:37:57
+David Smith: Nope.
+
+13:38:00 --> 13:38:06
+Tshari Yancey: Place it in the folder seasons 26, 27 narrative.
+
+13:38:06 --> 13:38:10
+David Smith: Uh, let's see… assignee…
+
+13:38:12 --> 13:38:16
+Tshari Yancey: Yeah, and you said it already exists on World Anvil, so, uh, yeah.
+
+13:38:15 --> 13:38:18
+David Smith: Yeah, so these are your issues that are open.
+
+13:38:18 --> 13:38:24
+Tshari Yancey: Okay, so I can link… can I link it through here, even though it's not 26 through 27?
+
+13:38:24 --> 13:38:29
+David Smith: I tell you what, let me stop my share. You share so I can see what you're looking at.
+
+13:38:25 --> 13:38:27
+Tshari Yancey: Here.
+
+13:38:29 --> 13:38:30
+Tshari Yancey: Okay.
+
+13:38:29 --> 13:38:32
+David Smith: Let me give you permission.
+
+13:38:36 --> 13:38:42
+David Smith: Oh, this is, is this in the way? Here we go. Right.
+
+13:38:43 --> 13:38:46
+David Smith: Well, I have to. Sure.
+
+13:38:48 --> 13:38:50
+David Smith: Share screen.
+
+13:38:55 --> 13:38:57
+Tshari Yancey: Samuel, how are you?
+
+13:38:56 --> 13:39:02
+David Smith: Hi, not here today. She's here virtually.
+
+13:38:58 --> 13:39:00
+Tshari Yancey: Yeah, no…
+
+13:39:01 --> 13:39:03
+Tshari Yancey: Hmph.
+
+13:39:04 --> 13:39:06
+David Smith: How come?
+
+13:39:05 --> 13:39:08
+Tshari Yancey: When do I send you a request? I mean, I…
+
+13:39:07 --> 13:39:10
+David Smith: Yeah, that's easier. There you go.
+
+13:39:09 --> 13:39:11
+Tshari Yancey: Okay.
+
+13:39:17 --> 13:39:19
+Tshari Yancey: Let me…
+
+13:39:18 --> 13:39:23
+David Smith: Speakers look good. We can — sounds really good, too. The what? The speakers.
+
+13:39:23 --> 13:39:26
+David Smith: Yeah, I like the speakers.
+
+13:39:26 --> 13:39:28
+David Smith: We have…
+
+13:39:28 --> 13:39:30
+David Smith: Many more.
+
+13:39:30 --> 13:39:34
+Tshari Yancey: Okay, so, um, yeah, it was in this one.
+
+13:39:34 --> 13:39:36
+David Smith: Okay, so that's in theater.
+
+13:39:36 --> 13:39:38
+Tshari Yancey: Yeah, storybook.
+
+13:39:36 --> 13:39:40
+David Smith: Notice right here, oh, let me, let me draw.
+
+13:39:40 --> 13:39:47
+David Smith: Right here. So that's in the theater. So if you go back to Qi.
+
+13:39:44 --> 13:39:46
+Tshari Yancey: Yes.
+
+13:39:48 --> 13:39:52
+David Smith: Click on Chi right here. Yeah, just click on that.
+
+13:39:53 --> 13:39:55
+David Smith: And then scroll down.
+
+13:39:56 --> 13:40:07
+David Smith: And it is the, uh… you'll find Blended Shadow Puppet… scroll back up a little bit. You'll see that, yeah, right here, these are the main meta projects.
+
+13:40:09 --> 13:40:15
+David Smith: Oh, scroll up a little bit more. Did I not have blended shadow puppet? I guess I don't. Oh, yeah, there.
+
+13:40:14 --> 13:40:15
+Tshari Yancey: Go ahead.
+
+13:40:15 --> 13:40:25
+David Smith: Yeah, there it is. So that's the main repo, and then other… so, for example, if we had blended shadow puppet novels, we might own a repo of…
+
+13:40:25 --> 13:40:29
+David Smith: If we wish, but at the moment, we'll put it in here.
+
+13:40:29 --> 13:40:38
+David Smith: And you should have access to this. Let me make sure that you have right access.
+
+13:40:29 --> 13:40:31
+Tshari Yancey: Okay.
+
+13:40:40 --> 13:40:43
+David Smith: Let's see, here it is.
+
+13:40:44 --> 13:40:50
+Tshari Yancey: Because I think it's just… it's fleshed out more on World Anvil, so if I can, like, have a…
+
+13:40:49 --> 13:40:54
+David Smith: Yeah, well, we should be able to link to World Anvil.
+
+13:40:50 --> 13:40:52
+Tshari Yancey: Oh, oh, oh.
+
+13:40:52 --> 13:41:02
+Tshari Yancey: Exactly. So, because that's what I'm noticing, the issue of, like, you guys are asking me, and everybody seems like, what's the history? And I was just like…
+
+13:41:02 --> 13:41:05
+Tshari Yancey: Me and Sam, like, fleshed that out already, so it's kind of like.
+
+13:41:04 --> 13:41:06
+David Smith: Right.
+
+13:41:05 --> 13:41:06
+Tshari Yancey: Yeah.
+
+13:41:06 --> 13:41:10
+David Smith: I think we did a lot of stuff last year as well, like world voting.
+
+13:41:09 --> 13:41:11
+Tshari Yancey: Yeah.
+
+13:41:11 --> 13:41:15
+David Smith: Hey, what's up? Let me get in.
+
+13:41:15 --> 13:41:21
+David Smith: Boy, I got low power here. Let's see. Authenticator.
+
+13:41:26 --> 13:41:28
+David Smith: How are you doing, Tashari?
+
+13:41:28 --> 13:41:32
+Tshari Yancey: Uh, doing pretty good. Can't complain. How are you doing?
+
+13:41:29 --> 13:41:31
+David Smith: Okay.
+
+13:41:31 --> 13:41:34
+David Smith: I'm surviving barely.
+
+13:41:33 --> 13:41:35
+Tshari Yancey: Yeah. Yeah.
+
+13:41:35 --> 13:41:39
+Tshari Yancey: Yes, that's that's the word. Yes. Surviving. Yeah.
+
+13:41:38 --> 13:41:40
+David Smith: How about you?
+
+13:41:39 --> 13:41:43
+Tshari Yancey: Um, yeah, same thing, just… just surviving.
+
+13:41:43 --> 13:41:46
+Tshari Yancey: Every day.
+
+13:41:44 --> 13:41:47
+David Smith: You're taking the holiday off?
+
+13:41:48 --> 13:41:54
+Tshari Yancey: Um, no, just, just, yeah, I'm still working during the holiday. What about, what about you?
+
+13:41:54 --> 13:41:58
+David Smith: Um, I might take two days off.
+
+13:41:57 --> 13:42:01
+Tshari Yancey: Okay, well, yeah, I mean, of course, Christmas and…
+
+13:42:00 --> 13:42:02
+David Smith: Yeah.
+
+13:42:01 --> 13:42:04
+Tshari Yancey: Maybe Christmas Eve.
+
+13:42:04 --> 13:42:09
+David Smith: I think because I feel like my workplace might pull a stunt and want me to go there.
+
+13:42:09 --> 13:42:13
+David Smith: during Christmas, because that's what they tried to do during Thanksgiving.
+
+13:42:12 --> 13:42:14
+Tshari Yancey: During Christmas?
+
+13:42:14 --> 13:42:18
+David Smith: Yeah, they have something going on during Christmas.
+
+13:42:18 --> 13:42:22
+Tshari Yancey: Oh, God, yes, Sam, um, put in, put in your time.
+
+13:42:20 --> 13:42:23
+David Smith: You know how seniors sound. Yeah.
+
+13:42:22 --> 13:42:27
+Tshari Yancey: Put in your time now. Tell them, like, you can't be there. Like, it's…
+
+13:42:25 --> 13:42:28
+David Smith: Ha ha, maybe.
+
+13:42:27 --> 13:42:30
+Tshari Yancey: It's Christmas, Adam, you know, like.
+
+13:42:29 --> 13:42:36
+David Smith: They almost, uh, cut my Thanksgiving off, too, so… yeah. And they don't give them overtime.
+
+13:42:34 --> 13:42:35
+Tshari Yancey: All right.
+
+13:42:36 --> 13:42:38
+Tshari Yancey: Yeah. Yeah.
+
+13:42:36 --> 13:42:38
+David Smith: Yeah. It's like the worst.
+
+13:42:39 --> 13:42:40
+Tshari Yancey: Again…
+
+13:42:39 --> 13:42:56
+David Smith: Uh, okay, so I gave you team access through the Shadow Puppet Spring production. I don't… I'll make a more generic blended Shadow Puppet team, but for right now, that's what I gave it to you, so you should have opportunity to be able to upload and commit, etc. I gave you write access.
+
+13:42:55 --> 13:42:58
+Tshari Yancey: Right. Can you show me where…
+
+13:42:59 --> 13:43:03
+Tshari Yancey: That is like where I can upload specifically. Is it in this one?
+
+13:43:02 --> 13:43:05
+David Smith: Yeah, scroll up, see where it says add file?
+
+13:43:06 --> 13:43:10
+Tshari Yancey: Yeah. Yeah, yeah, yeah. Okay.
+
+13:43:07 --> 13:43:09
+David Smith: Right here. You'll answer the first one.
+
+13:43:09 --> 13:43:25
+David Smith: You can either create a new one or you upload it. This is putting it right. Yeah. So here you notice that it created the file in the folder that you were in on the left hand side, which is the root directory.
+
+13:43:25 --> 13:43:31
+David Smith: So, what is it that you want to upload? We're just going to try one thing right now, so we can sort of talk through.
+
+13:43:26 --> 13:43:28
+Tshari Yancey: So, I'll do it.
+
+13:43:30 --> 13:43:37
+Tshari Yancey: Um, I don't want to upload anything, I just want to create it to… Archer's Journey World Lore.
+
+13:43:37 --> 13:43:41
+Tshari Yancey: So it's a direct link of, you know, everybody.
+
+13:43:41 --> 13:43:44
+Tshari Yancey: just knowing what the world lore is and like.
+
+13:43:43 --> 13:43:53
+David Smith: Yeah, and maybe just call it world lore, because it is the blended shadow puppet, unless we're thinking Archer's Journey is only one of many tales, so maybe it is.
+
+13:43:51 --> 13:43:56
+Tshari Yancey: Yeah, Archer's Journey specifically.
+
+13:43:54 --> 13:43:56
+David Smith: Okay.
+
+13:43:57 --> 13:44:04
+David Smith: And then what I would do is I would go to the end of world lore. Keep going.
+
+13:44:05 --> 13:44:07
+David Smith: And then put a slash.
+
+13:44:08 --> 13:44:12
+David Smith: No, a slash, not a dash.
+
+13:44:12 --> 13:44:14
+Tshari Yancey: That is the link.
+
+13:44:13 --> 13:44:14
+David Smith: Now…
+
+13:44:14 --> 13:44:15
+Tshari Yancey: Okay.
+
+13:44:14 --> 13:44:31
+David Smith: you're gonna create a file, maybe it's World Anvil Links, or maybe it's the story of Kunti and Karna, or it's Continents, you know, it can be anything, but now we have a folder called World Lore. So if you want to create a new folder, a new file, you can put it there.
+
+13:44:27 --> 13:44:29
+Tshari Yancey: Ah…
+
+13:44:32 --> 13:44:33
+David Smith: Um…
+
+13:44:32 --> 13:44:35
+Tshari Yancey: So it could be like characters.
+
+13:44:34 --> 13:44:40
+David Smith: Yeah.md if you want to make it a markdown. So .md, lowercase.
+
+13:44:40 --> 13:44:42
+David Smith: And then…
+
+13:44:42 --> 13:44:52
+David Smith: Uh, you can go down into the enter file contents, right here. Just type blah blah blah, just type anything, blah blah blah, I don't care.
+
+13:44:52 --> 13:44:58
+David Smith: Okay, and now go to the commit. I see you guys.
+
+13:44:58 --> 13:45:00
+Tshari Yancey: Ah, okay.
+
+13:44:59 --> 13:45:01
+David Smith: Oh, dear. Now…
+
+13:45:00 --> 13:45:03
+Tshari Yancey: Added an extension description.
+
+13:45:02 --> 13:45:19
+David Smith: It's actually been really helpful. Well, you just created characters.md, but you also created the, you created the folder, right? The world anvil folder or the, no, world lore created under extended description, say created a world lore folder.
+
+13:45:19 --> 13:45:20
+David Smith: As well.
+
+13:45:21 --> 13:45:24
+David Smith: and throw it across the back here.
+
+13:45:24 --> 13:45:25
+David Smith: I can like.
+
+13:45:25 --> 13:45:35
+David Smith: Folder, yeah. Okay, so now commit the changes. It will look to make sure that there aren't any conflicts, which there aren't.
+
+13:45:35 --> 13:45:43
+David Smith: And now, there it is. So, let me go to my version and see if it's on mine. So, I'm going to share my screen now, just because…
+
+13:45:43 --> 13:45:51
+David Smith: Just because. How do I get rid of you? I think I go here.
+
+13:45:52 --> 13:45:54
+David Smith: Okay.
+
+13:45:53 --> 13:45:58
+Tshari Yancey: Then I can do it again with, let's say.
+
+13:45:54 --> 13:45:55
+David Smith: And…
+
+13:45:56 --> 13:46:02
+David Smith: Yeah, let me just, so here I am in Meta Blended Shadow Puppet.
+
+13:46:02 --> 13:46:16
+David Smith: And, uh… Archer's Journey World Lore, there it is, there's your characters.md, blah blah blah, blah blah. Okay? So it's in. You committed, and it's in the directory.
+
+13:46:17 --> 13:46:32
+David Smith: here's a recommendation. If you're doing one or two at a time, or you see something, it's perfectly fine to put them into main, but if not, and you're doing a whole bunch, and you're afraid that you might lose something, then create a new, um, branch.
+
+13:46:32 --> 13:46:34
+David Smith: In fact, we have these branches.
+
+13:46:34 --> 13:46:37
+David Smith: What's in religion?
+
+13:46:37 --> 13:46:40
+David Smith: Yeah, it's here. It's gone. Oh, wait.
+
+13:46:41 --> 13:46:50
+David Smith: Stuff. Yeah, see, so… Yeah, so we had these in religion. I'm going to kill that branch.
+
+13:46:50 --> 13:46:52
+David Smith: Anyway.
+
+13:46:53 --> 13:47:00
+David Smith: You can create your own branch to Shari, and then you do your work there, and then we merge the branch.
+
+13:47:00 --> 13:47:03
+David Smith: And that way, you don't overwrite stuff.
+
+13:47:04 --> 13:47:08
+David Smith: Let me delete. Delete.
+
+13:47:06 --> 13:47:08
+Tshari Yancey: Okay.
+
+13:47:08 --> 13:47:12
+David Smith: delete, delete.
+
+13:47:12 --> 13:47:15
+David Smith: Yeah, Brett, you want me to teach you better than that? Look, it.
+
+13:47:13 --> 13:47:15
+Tshari Yancey: Turn it.
+
+13:47:15 --> 13:47:19
+David Smith: Oh, wait, here's a hierarchy. Maybe I don't delete this one.
+
+13:47:19 --> 13:47:23
+David Smith: Bye-bye. Take care. See you guys. Bye.
+
+13:47:25 --> 13:47:27
+David Smith: There are those people.
+
+13:47:26 --> 13:47:29
+Tshari Yancey: Oh, why isn't it? Hmm.
+
+13:47:27 --> 13:47:36
+David Smith: Okay, active… yeah, I just killed them all, so that's good. Okay, so if we go back to the branches, we go back to code… Okay, so now this is clean.
+
+13:47:37 --> 13:47:50
+David Smith: Now it's clean. Okay. So… but we don't have to if you're doing one or two things, uploading, etc. Another thing that is useful is that we build a README. I'll build a README real quick.
+
+13:47:50 --> 13:47:54
+David Smith: It's easy. Create new file.
+
+13:47:55 --> 13:48:00
+Tshari Yancey: Do you want to share your screen? I'm sharing the world annual screen.
+
+13:47:59 --> 13:48:03
+David Smith: Oh, I thought I was sharing to you, sorry.
+
+13:48:02 --> 13:48:06
+Tshari Yancey: No, no, no, no, it's fine. I was… I was…
+
+13:48:05 --> 13:48:10
+David Smith: Uh, this will… I will describe, uh…
+
+13:48:10 --> 13:48:27
+David Smith: What is in this folder? So I'm just putting that commit to changes. Laurie and Jessica from FYP said hi. Who did? Laurie and Jessica from first year program. Oh, yeah. Excellent. Yeah. They said hi. Yeah, I like them both.
+
+13:48:27 --> 13:48:31
+David Smith: Let's see. OK, so I'm going to commit to main branch.
+
+13:48:32 --> 13:48:47
+David Smith: And now there's a readme. And then the readme is where you can put stuff like, we use World Anvil. Here's a link to World Anvil. These are the different things that we have.
+
+13:48:47 --> 13:48:56
+David Smith: blah, blah, blah. We'll figure out how we want to use this particular area. But I'm still, you know, somewhat, um…
+
+13:48:56 --> 13:49:08
+David Smith: interested in continuing to expand the World Anvil site, because it has so many tools that are perfect for world creation. I mean, that's what it's for, so why not figure out a way of…
+
+13:49:05 --> 13:49:12
+Tshari Yancey: Yeah, and it gives… and it… it gives the aesthetic of, like, just overall of what…
+
+13:49:09 --> 13:49:10
+David Smith: Go ahead.
+
+13:49:12 --> 13:49:14
+Tshari Yancey: The Archer's Journey is, so…
+
+13:49:14 --> 13:49:19
+David Smith: Yeah, and as we continue to build out the world, we should have a world map.
+
+13:49:19 --> 13:49:21
+Tshari Yancey: Yeah. Yeah.
+
+13:49:19 --> 13:49:35
+David Smith: We should have continent map, country map, economics. We need the whole world and what it means. And so this is an interesting set of thought experiments that don't necessarily have to be involved with the theatrical production itself.
+
+13:49:35 --> 13:49:54
+David Smith: but it helps us inform the world in which the theatrical production is occurring, beyond the borders of this very, you know, narrow… it's really the view of the world from the two brothers. Occasionally we got the princess, but it's always about the two brothers, so far.
+
+13:49:53 --> 13:49:55
+Tshari Yancey: Others did.
+
+13:49:54 --> 13:50:02
+David Smith: There is the princess's dream, you know, there are some moments where we didn't have them, but for the most part, it's from the viewpoint of the two brothers.
+
+13:50:02 --> 13:50:03
+Tshari Yancey: Yeah.
+
+13:50:03 --> 13:50:05
+David Smith: Okay.
+
+13:50:06 --> 13:50:10
+David Smith: So you wanted to share, uh, World Anvil, or…
+
+13:50:10 --> 13:50:19
+Tshari Yancey: Um, yeah, yeah, yeah. I was going to… I'm gonna do this one thing right now. I'm creating another, um…
+
+13:50:16 --> 13:50:18
+David Smith: Mm-hmm.
+
+13:50:20 --> 13:50:24
+Tshari Yancey: branch on GitHub, and then I'll share the world answer.
+
+13:50:23 --> 13:50:24
+David Smith: Okay.
+
+13:50:28 --> 13:50:30
+David Smith: I don't know. Anything?
+
+13:50:30 --> 13:50:34
+David Smith: The baddie, the baddie, I'm not guessing how we're gonna do.
+
+13:50:36 --> 13:50:38
+David Smith: I don't remember what's in the workspace.
+
+13:50:41 --> 13:50:42
+Tshari Yancey: I don't share.
+
+13:50:44 --> 13:50:47
+Tshari Yancey: Okay, okay.
+
+13:50:47 --> 13:50:50
+Tshari Yancey: It's moving slow, this laptop is…
+
+13:50:51 --> 13:50:53
+Tshari Yancey: Very old.
+
+13:50:55 --> 13:50:58
+David Smith: Okay, I see you're starting to share.
+
+13:50:58 --> 13:51:03
+Tshari Yancey: Okay. Only problem I'm having is I can't touch anything on the…
+
+13:51:03 --> 13:51:07
+Tshari Yancey: On the World Anvil site, it's, like, not letting me…
+
+13:51:05 --> 13:51:07
+David Smith: Oh, really?
+
+13:51:07 --> 13:51:08
+Tshari Yancey: Here.
+
+13:51:07 --> 13:51:10
+David Smith: I need to give you access then.
+
+13:51:09 --> 13:51:13
+Tshari Yancey: No, no, no, I have access. I believe it's my computer.
+
+13:51:12 --> 13:51:16
+David Smith: Yeah, but you're showing me space anvil, not world anvil.
+
+13:51:18 --> 13:51:21
+Tshari Yancey: I know, this won't move. I don't know what's…
+
+13:51:21 --> 13:51:23
+Tshari Yancey: Like, I've been…
+
+13:51:23 --> 13:51:26
+Tshari Yancey: Doing that and it's not even.
+
+13:51:27 --> 13:51:31
+David Smith: Well, it's just that no, you see, I'll take that.
+
+13:51:31 --> 13:51:35
+David Smith: Federally, right?
+
+13:51:35 --> 13:51:37
+Tshari Yancey: Okay, and…
+
+13:51:43 --> 13:51:45
+David Smith: Yeah, you're right.
+
+13:51:45 --> 13:51:50
+David Smith: Okay, I'm going to get rid of it by clicking. Okay, I got rid of it. Did you get rid of it?
+
+13:51:55 --> 13:51:57
+Tshari Yancey: Okay, I read, uploaded…
+
+13:51:58 --> 13:52:00
+Tshari Yancey: Like I refreshed it.
+
+13:52:00 --> 13:52:02
+Tshari Yancey: Let me see, I'm still not…
+
+13:52:02 --> 13:52:04
+Tshari Yancey: What's going on?
+
+13:52:04 --> 13:52:07
+David Smith: Yep, that's what I did. Just close there.
+
+13:52:08 --> 13:52:10
+Tshari Yancey: It has to be my laptop.
+
+13:52:09 --> 13:52:11
+David Smith: Mm-hmm.
+
+13:52:10 --> 13:52:13
+Tshari Yancey: Generally, I think it pops up. It's like.
+
+13:52:11 --> 13:52:12
+David Smith: I've been here.
+
+13:52:13 --> 13:52:17
+David Smith: Are you leaving? Okay, cool. Just let me verify.
+
+13:52:15 --> 13:52:18
+Tshari Yancey: Let me click here. Let's see.
+
+13:52:18 --> 13:52:24
+David Smith: Oh, Space Anvil is a map making and world building software that works with World Anvil.
+
+13:52:25 --> 13:52:27
+David Smith: Okay.
+
+13:52:29 --> 13:52:31
+David Smith: Okay.
+
+13:52:32 --> 13:52:35
+David Smith: Yeah. Well, my, my, my head works out.
+
+13:52:34 --> 13:52:39
+Tshari Yancey: Okay, let me try to open another browser.
+
+13:52:35 --> 13:52:38
+David Smith: Was it good? It's good.
+
+13:52:40 --> 13:52:43
+David Smith: Save this panel. Copy this one.
+
+13:52:43 --> 13:52:48
+David Smith: But anyways, before you get caught up on that, there's…
+
+13:52:49 --> 13:52:52
+David Smith: There's a different .
+
+13:52:53 --> 13:52:55
+David Smith: Okay.
+
+13:52:54 --> 13:52:59
+Tshari Yancey: Because I want to show you guys what, um… well, Sam knows, we, we, um…
+
+13:52:59 --> 13:53:03
+Tshari Yancey: Worked the majority of, like, World Anvil, just building…
+
+13:53:03 --> 13:53:19
+David Smith: Yeah. Yeah. So we spent like the, the past, like the past year, like taking Tashari's old scripts. Yeah. And then I put like entries on what individual character did. So.
+
+13:53:04 --> 13:53:05
+Tshari Yancey: And…
+
+13:53:19 --> 13:53:26
+David Smith: I think John updated it while I was not here, and I don't know what happened after that.
+
+13:53:26 --> 13:53:31
+Tshari Yancey: Yeah, John was working on it for a little while, then I went back…
+
+13:53:31 --> 13:53:33
+Tshari Yancey: Survive.
+
+13:53:31 --> 13:53:35
+David Smith: Okay, this is what we have, so…
+
+13:53:36 --> 13:53:39
+David Smith: Let me go back, share my screen.
+
+13:53:38 --> 13:53:42
+Tshari Yancey: Yeah, can, yeah, can you close my site?
+
+13:53:41 --> 13:53:42
+David Smith: Mm-hmm.
+
+13:53:42 --> 13:53:43
+David Smith: Okay.
+
+13:53:43 --> 13:53:45
+David Smith: Share.
+
+13:53:46 --> 13:53:49
+David Smith: Okay, so this is our Teslantia.
+
+13:53:49 --> 13:53:55
+David Smith: Well, which was — I started as a test.
+
+13:53:55 --> 13:54:01
+David Smith: It's become the, uh, sort of… It's the name of the world, I guess. Anyway…
+
+13:53:59 --> 13:54:05
+Tshari Yancey: Yeah, so that's how I want to… this is how I want to branch it out on, um, on GitHub. So we'll have settlements.
+
+13:54:05 --> 13:54:08
+David Smith: OK. Yeah, it's — yeah.
+
+13:54:05 --> 13:54:09
+Tshari Yancey: I have world characters, deities.
+
+13:54:08 --> 13:54:10
+David Smith: Okay.
+
+13:54:09 --> 13:54:13
+Tshari Yancey: And I believe Sam developed World Creatures, because…
+
+13:54:13 --> 13:54:15
+Tshari Yancey: He, um…
+
+13:54:14 --> 13:54:16
+David Smith: world creatures.
+
+13:54:17 --> 13:54:21
+Tshari Yancey: Buildings, geography, religions, yeah.
+
+13:54:17 --> 13:54:19
+David Smith: Nothing in it, though.
+
+13:54:21 --> 13:54:23
+David Smith: Episode one.
+
+13:54:23 --> 13:54:27
+David Smith: Catanra Timeline.
+
+13:54:26 --> 13:54:30
+Tshari Yancey: Yeah. Which is, uh, Sam's game.
+
+13:54:27 --> 13:54:29
+David Smith: buildings.
+
+13:54:30 --> 13:54:31
+Tshari Yancey: So.
+
+13:54:30 --> 13:54:34
+David Smith: Yeah, I remember the game. That's his Twitch game, right?
+
+13:54:34 --> 13:54:45
+David Smith: But there's a chance for me to actually make it into animation as well. Absolutely. AI is developing is very possible to make it into an animation and put it online.
+
+13:54:45 --> 13:55:06
+David Smith: Which one? So I made a parallel universe game that took place. We have a show. And I made like a parallel universe game and I put it online. I built on Twitch. It's like a story game. So I'm noticing we may want to change our name, but make based around Hinduism.
+
+13:55:06 --> 13:55:16
+David Smith: Yeah, yeah. Actually, I built something. Yeah, so this would be what I would say would be.
+
+13:55:07 --> 13:55:13
+Tshari Yancey: Yeah, that's the whole, like, yeah, the the religion of of the.
+
+13:55:17 --> 13:55:20
+David Smith: Do I change it here?
+
+13:55:21 --> 13:55:28
+David Smith: You have a gaming laptop too. That's fun. But I think I have to change the name here.
+
+13:55:28 --> 13:55:44
+David Smith: Mac? I use a computer called Omen. The old one. There's the old one? Yeah, I mean, I don't mind us building a religion based on Hinduism.
+
+13:55:30 --> 13:55:36
+Tshari Yancey: Because isn't it offensive if you, like, fully draw concepts from Hinduism, or if you have…
+
+13:55:36 --> 13:55:38
+Tshari Yancey: Like…
+
+13:55:44 --> 13:55:46
+Tshari Yancey: But it can't be Hinduism.
+
+13:55:45 --> 13:56:00
+David Smith: It's just, it's not the same world, right? So they'd have a different word or a different something. But it's up to you. But what I'm thinking is, is that when we move it into the new world that we're, it's not…
+
+13:56:00 --> 13:56:11
+David Smith: it's like in Game of Thrones, Westeros is England, but he didn't call it England, he called it Westeros, you know? So… so I think that's what we want, also.
+
+13:56:07 --> 13:56:09
+Tshari Yancey: Right. Yeah. Yeah. Okay.
+
+13:56:11 --> 13:56:29
+David Smith: But I'm… so I'm saying that this is an inspiration, and I'd imagine there may be other religions as well, right? It doesn't… but the religion of these people, of this culture, of this area of the world, or whatever, is going to be based on the Hindu epics, the Hindu philosophy.
+
+13:56:25 --> 13:56:26
+Tshari Yancey: Yes.
+
+13:56:27 --> 13:56:28
+Tshari Yancey: Okay.
+
+13:56:29 --> 13:56:44
+David Smith: Um, but we also have magic. We have some small amounts of magic, so we have to sort of work out what that means. And, uh, untitled. These are probably just guesses, right?
+
+13:56:33 --> 13:56:34
+Tshari Yancey: Yeah, that…
+
+13:56:38 --> 13:56:40
+Tshari Yancey: Okay, yeah.
+
+13:56:44 --> 13:56:45
+Tshari Yancey: Yeah.
+
+13:56:44 --> 13:56:56
+David Smith: I think if it's, uh, if it's entitled, that, that is collaborate with AI. Yeah, let's just check though. It's online right now.
+
+13:56:49 --> 13:56:51
+Tshari Yancey: We didn't delete it, yeah.
+
+13:56:54 --> 13:56:58
+Tshari Yancey: But yeah, so this is what I'm gonna put on GitHub, and…
+
+13:56:56 --> 13:57:02
+David Smith: Sir, should I say closing? I don't know.
+
+13:56:58 --> 13:57:01
+Tshari Yancey: So technically, do I have to, like…
+
+13:57:01 --> 13:57:08
+Tshari Yancey: do a read.md on GitHub, or should I just link these pages and just continue working on…
+
+13:57:02 --> 13:57:04
+David Smith: from the best of them.
+
+13:57:07 --> 13:57:18
+David Smith: Well, I think… I think what we can do is we can use GitHub as the way to get here, but I'm not sure, like, for example, if I go here, can I…
+
+13:57:13 --> 13:57:15
+Tshari Yancey: Okay.
+
+13:57:19 --> 13:57:23
+Tshari Yancey: But I continue, like, fleshing it out on here and then, like, just linking.
+
+13:57:21 --> 13:57:26
+David Smith: Orange juice online. You want to buy my laptop? Buy a laptop.
+
+13:57:24 --> 13:57:32
+Tshari Yancey: So, like, so people, like, you know, when we start production, people can know where to, like, go to to…
+
+13:57:26 --> 13:57:37
+David Smith: Yeah, I'm looking. Okay, yes. So here's where you link. You can just grab this.
+
+13:57:37 --> 13:57:41
+David Smith: Let's just say I'm going to do it. I'm going to go here.
+
+13:57:40 --> 13:57:41
+Tshari Yancey: Right.
+
+13:57:41 --> 13:57:45
+David Smith: Now I'm going to open up Blended Shadow Puppet.
+
+13:57:46 --> 13:57:48
+David Smith: Uh…
+
+13:57:49 --> 13:57:52
+David Smith: I should put it at the top, but I'm not.
+
+13:57:52 --> 13:57:54
+David Smith: And then…
+
+13:57:55 --> 13:58:07
+David Smith: There it is. So I'm in blended shadow puppet. And then this is the world lore. And then so what I'm going to do is I'm going to.
+
+13:58:08 --> 13:58:10
+David Smith: So, for example.
+
+13:58:10 --> 13:58:29
+David Smith: which is pretty good, because I didn't know any. I guess I have to edit it. The main site for this world building is on world anvil.
+
+13:58:29 --> 13:58:33
+David Smith: Here is the link. Okay.
+
+13:58:33 --> 13:58:34
+David Smith: Yes.
+
+13:58:35 --> 13:58:51
+David Smith: So there it is. Let me test it.
+
+13:58:51 --> 13:59:02
+David Smith: Open link in new window. Oh, that took me to Hinduism. What I really want to do is I want to be on the home page.
+
+13:59:01 --> 13:59:03
+Tshari Yancey: Oklahoma, yeah.
+
+13:59:03 --> 13:59:06
+David Smith: which is here.
+
+13:59:06 --> 13:59:08
+David Smith: Thank you.
+
+13:59:08 --> 13:59:12
+David Smith: Up. Back. Edit.
+
+13:59:13 --> 13:59:16
+David Smith: Star, zero, zero, zero.
+
+13:59:14 --> 13:59:19
+Tshari Yancey: And then I could change that name, right, to Salandia? Salandia. I guess.
+
+13:59:16 --> 13:59:25
+David Smith: Yeah. Okay, so let's.
+
+13:59:19 --> 13:59:20
+Tshari Yancey: Okay.
+
+13:59:23 --> 13:59:29
+Tshari Yancey: And yeah, this is what I mean. I want to do this for every, um…
+
+13:59:28 --> 13:59:43
+David Smith: Perfect. Yeah. And this is all should be in here because it's the whole world. It's not about Act 3, right? If it's Act 3 or it's a puppet shape.
+
+13:59:29 --> 13:59:32
+Tshari Yancey: folder that I have under Archer's Journey World Lore.
+
+13:59:32 --> 13:59:33
+Tshari Yancey: Okay.
+
+13:59:39 --> 13:59:40
+Tshari Yancey: Exactly.
+
+13:59:43 --> 13:59:50
+David Smith: it goes into the theater. But if it's about the characters, or the country, or something like that, it goes here.
+
+13:59:44 --> 13:59:46
+Tshari Yancey: Right.
+
+13:59:50 --> 13:59:51
+David Smith: Let me just check.
+
+13:59:52 --> 13:59:56
+David Smith: Okay, so there it is.
+
+13:59:57 --> 13:59:59
+David Smith: Here's our codex.
+
+13:59:57 --> 14:00:00
+Tshari Yancey: Yeah, yeah, we have like, yeah, we have a lot of like.
+
+14:00:00 --> 14:00:03
+David Smith: Yeah, lots of links.
+
+14:00:01 --> 14:00:06
+Tshari Yancey: right Central characters World antagonist special character yeah.
+
+14:00:03 --> 14:00:18
+David Smith: There we go. Yeah, so this is where this is. So, on some level, never reinvent something if it's… if we already have it. It makes sense, though, that there are… there will be things, perhaps, that go into…
+
+14:00:12 --> 14:00:14
+Tshari Yancey: Yeah, yeah.
+
+14:00:18 --> 14:00:33
+David Smith: the GitHub site that don't go on to Testlantia. I don't know, but, you know, we want to think about that. What we don't want to get into is this habit that we have to update… if we update something, we have to update it in… in multiple places.
+
+14:00:33 --> 14:00:34
+Tshari Yancey: Right.
+
+14:00:33 --> 14:00:37
+David Smith: The optimization comes from. Yeah, you put it on each.
+
+14:00:35 --> 14:00:41
+Tshari Yancey: Yeah, so this, yeah, this, that was just a question that I wanted to, like, actually, like, I'm gonna create, like, the…
+
+14:00:37 --> 14:00:44
+David Smith: Yeah.
+
+14:00:41 --> 14:00:45
+Tshari Yancey: the repository under the same thing in GitHub, the world lore.
+
+14:00:44 --> 14:00:47
+David Smith: Go ahead. Yep.
+
+14:00:45 --> 14:00:48
+Tshari Yancey: And just, um, link…
+
+14:00:48 --> 14:00:49
+David Smith: Okay.
+
+14:00:49 --> 14:00:56
+Tshari Yancey: To this, so I don't have to, like, keep going back and forth to Google Drive, and like, well, of course I'm…
+
+14:00:49 --> 14:00:50
+David Smith: Yeah, okay.
+
+14:00:52 --> 14:00:58
+David Smith: Yep, yep, yep, yep, that makes sense. So I'm going to build you an issue.
+
+14:00:57 --> 14:00:59
+Tshari Yancey: Yes.
+
+14:00:59 --> 14:01:01
+David Smith: Issue.
+
+14:01:01 --> 14:01:17
+David Smith: New issue. Let's see. Identify, organize, and publish all the material in.
+
+14:01:18 --> 14:01:23
+David Smith: It's Ashari's Google Drive. I guess that's what we're talking about, right?
+
+14:01:22 --> 14:01:24
+Tshari Yancey: Yeah, yeah.
+
+14:01:24 --> 14:01:26
+David Smith: Yeah, so, um…
+
+14:01:24 --> 14:01:28
+Tshari Yancey: Just, just smoking the material over, just like that.
+
+14:01:26 --> 14:01:32
+David Smith: Yeah, take all your materials, go through them.
+
+14:01:32 --> 14:01:35
+David Smith: Organize…
+
+14:01:35 --> 14:01:49
+David Smith: in Google into a single folder and then transfer all this material to appropriate locations.
+
+14:01:49 --> 14:02:04
+David Smith: Either by uploading a PDF or markdown to GitHub or by providing a persistent link.
+
+14:02:04 --> 14:02:18
+David Smith: My suggestion is that if it is a final or historical document that we convert to PDF and upload into.
+
+14:02:18 --> 14:02:26
+David Smith: GitHub. Is that good enough?
+
+14:02:26 --> 14:02:28
+Tshari Yancey: Yeah, that works.
+
+14:02:26 --> 14:02:39
+David Smith: Okay, let me just. I type fast but sloppy, and then I have to go back and fix. Okay.
+
+14:02:40 --> 14:02:43
+Tshari Yancey: Yeah, I do too.
+
+14:02:40 --> 14:02:46
+David Smith: I'm going to say something. Okay. Upload. Okay. So.
+
+14:02:46 --> 14:02:53
+David Smith: And this is wait. Why don't I have your own code? Oh, here it is.
+
+14:02:53 --> 14:02:55
+David Smith: Assignees.
+
+14:02:56 --> 14:02:59
+David Smith: Download. There you are.
+
+14:02:59 --> 14:03:01
+David Smith: Wow. Oops.
+
+14:03:01 --> 14:03:07
+David Smith: I guess that's all I need to do. There you are.
+
+14:03:07 --> 14:03:10
+David Smith: And I'm going to create it.
+
+14:03:13 --> 14:03:18
+David Smith: Okay, so this should show up in your issues.
+
+14:03:17 --> 14:03:21
+Tshari Yancey: Yes, let me… I'll go back in…
+
+14:03:18 --> 14:03:20
+David Smith: Yeah, yes, that's good.
+
+14:03:22 --> 14:03:23
+David Smith: Yeah.
+
+14:03:23 --> 14:03:27
+David Smith: This will be a consumer who hasn't.
+
+14:03:27 --> 14:03:28
+Tshari Yancey: Mm-hmm.
+
+14:03:28 --> 14:03:35
+David Smith: Yeah, you have to optimize the site because whenever you give your portfolio to someone, anyone has to access it.
+
+14:03:35 --> 14:03:48
+David Smith: Meet on the phone or all. Okay, good.
+
+14:03:36 --> 14:03:40
+Tshari Yancey: And also another question. Okay, I got the email that it's my.
+
+14:03:40 --> 14:03:46
+Tshari Yancey: Another question I do have for the wings.
+
+14:03:47 --> 14:03:55
+Tshari Yancey: For the connecting piece, like, it can be stabilized by using just the, like…
+
+14:03:48 --> 14:03:54
+David Smith: I'm just curious. Where do you buy that from?
+
+14:03:54 --> 14:04:00
+David Smith: Thank you.
+
+14:03:55 --> 14:03:56
+Tshari Yancey: Give her.
+
+14:03:56 --> 14:04:03
+Tshari Yancey: side, I can't… yeah, I should have been there, because I can't describe what it looks like to you. When you see it, it's like, okay, yeah.
+
+14:04:02 --> 14:04:18
+David Smith: Well, hold on, hold on. Does it work for Galaxy? Well, this is iPhone specific. Thank you very much for the tips. Okay.
+
+14:04:16 --> 14:04:17
+Tshari Yancey: Thank you.
+
+14:04:18 --> 14:04:24
+David Smith: It's positive. Oh, wow. This, right? Short hair. Okay.
+
+14:04:21 --> 14:04:26
+Tshari Yancey: Yeah, and you want to stabilize more. So…
+
+14:04:24 --> 14:04:38
+David Smith: My take to Shari is that if we put them on with hinges… Yeah, he's, like, doing magic tricks, and the IKEA air boots, and saying, you know, what they're… But I think we also want to add plates. Yeah, okay, that makes sense.
+
+14:04:38 --> 14:04:53
+David Smith: like up in the I know you can't see plates up in the corners. Instead of yeah, I ordered a bunch tools and pages the same. So it may be we make different pages and different websites and link them all together.
+
+14:04:41 --> 14:04:44
+Tshari Yancey: Yeah, I switched my screen, so don't worry, yeah.
+
+14:04:45 --> 14:04:48
+Tshari Yancey: Okay. Yeah, yeah, so…
+
+14:04:48 --> 14:04:58
+Tshari Yancey: But yeah, you have, you have, like, these, um, these skinny, very thin metal, um, plates that, I don't know if you want me to use that for that?
+
+14:04:53 --> 14:05:13
+David Smith: Yeah, but I bought new ones with five… with five holes, they're designed for these corners. They were supposed to arrive today, but they haven't yet, so I have to hunt them down. But we should have other mounting things. My take is that.
+
+14:05:03 --> 14:05:04
+Tshari Yancey: Okay, okay.
+
+14:05:09 --> 14:05:10
+Tshari Yancey: Okay.
+
+14:05:13 --> 14:05:29
+David Smith: We'll need those on the outside. The hinges will help stabilize it against the main, um… They still open up in my portfolio. …the main central piece of the triptych. And so, uh… but we do wanna… we do wanna see what it feels like. …in the back, because they have…
+
+14:05:23 --> 14:05:24
+Tshari Yancey: Bye.
+
+14:05:28 --> 14:05:30
+Tshari Yancey: Okay.
+
+14:05:29 --> 14:05:44
+David Smith: But we have them right. You built them. So it's just a matter of of mounting them and adding, yeah. Seamlessly. No one can tell the difference. It looks the same. Yeah. Okay. Okay. So we'll hold off on that. We have the we have the box. I'm not showing it to you, but you know it's here.
+
+14:05:32 --> 14:05:33
+Tshari Yancey: Okay.
+
+14:05:33 --> 14:05:39
+Tshari Yancey: I'm just making them stand. Exactly. Making them stand. Yeah.
+
+14:05:39 --> 14:05:40
+Tshari Yancey: Okay.
+
+14:05:44 --> 14:05:45
+Tshari Yancey: Yeah.
+
+14:05:44 --> 14:05:52
+David Smith: And we'll work with this on the 11th or 12th, whenever you're in in January. Get that up. That's an important part.
+
+14:05:50 --> 14:05:51
+Tshari Yancey: Yeah.
+
+14:05:52 --> 14:05:54
+Tshari Yancey: Yeah, yeah, definitely, yeah.
+
+14:05:53 --> 14:06:02
+David Smith: Okay. Let me, I'll put this back. So we're just working on the stage now, right? That's right.
+
+14:05:54 --> 14:05:55
+Tshari Yancey: Okay.
+
+14:06:00 --> 14:06:11
+Tshari Yancey: Yeah, basically, those two frames, like, I built them, like, before Thanksgiving, so that's done. We just have to stable… like, I just have to stabilize them so they can stand, so they won't fall.
+
+14:06:07 --> 14:06:10
+David Smith: I'll go to them.
+
+14:06:10 --> 14:06:18
+David Smith: Yeah, because because I've been out of the loop for a while. So so I have no idea what's going on.
+
+14:06:17 --> 14:06:24
+Tshari Yancey: Oh, yeah, yeah, yeah. I've been building the stage since the summertime, Sam, so don't worry about it. You're good. You're good. Come on.
+
+14:06:20 --> 14:06:28
+David Smith: Ah, yeah, yeah, yeah, yeah, because I've been caught up with work as well, and it's been…
+
+14:06:26 --> 14:06:30
+Tshari Yancey: How are you? How are you, Farali? Are you okay?
+
+14:06:29 --> 14:06:33
+David Smith: Um… I'll tell you later.
+
+14:06:32 --> 14:06:34
+Tshari Yancey: Okay, yeah.
+
+14:06:33 --> 14:06:36
+David Smith: I'll tell you later, once a Zoom meeting is over.
+
+14:06:34 --> 14:06:35
+Tshari Yancey: Hey.
+
+14:06:35 --> 14:06:41
+Tshari Yancey: Yeah, and I'll… and I'll give you some, like, information on what you could do, because…
+
+14:06:41 --> 14:06:45
+Tshari Yancey: They're taking it, Sam. It's not right, you know, like, you know.
+
+14:06:44 --> 14:07:03
+David Smith: I'll tell you how messed up it is later. There's a reason why we're all green now. You know, in Chinese culture, green is considered one of the most unlucky colors. If you wear it on your head, it means that your girlfriend abandoned you. Yeah, it literally means.
+
+14:06:46 --> 14:06:48
+Tshari Yancey: Yeah, but…
+
+14:06:51 --> 14:06:52
+Tshari Yancey: Okay.
+
+14:06:59 --> 14:07:00
+Tshari Yancey: Really?
+
+14:07:03 --> 14:07:18
+David Smith: uh, you know Chinese person would be wearing green, except for me, of course, because I clearly hate my job to the brink of, uh, they call me to do random stuff, so as a grudge, I bought, like, a whole Slytherin outfit, and I wore it to, uh.
+
+14:07:06 --> 14:07:08
+Tshari Yancey: Yeah, right.
+
+14:07:08 --> 14:07:09
+Tshari Yancey: be…
+
+14:07:18 --> 14:07:20
+David Smith: Uh, to work.
+
+14:07:19 --> 14:07:24
+Tshari Yancey: Oh my god. I was like, yeah, you got him a Slytherin hat, like, that's my, that's…
+
+14:07:20 --> 14:07:23
+David Smith: And and and everybody was like.
+
+14:07:23 --> 14:07:31
+David Smith: Yeah, and everybody was like, that guy can't be real. He's wearing all green. One of the ladies was saying, oh yeah, it's a good color.
+
+14:07:31 --> 14:07:32
+Tshari Yancey: Yes.
+
+14:07:31 --> 14:07:43
+David Smith: And then now they have to live with it because I wear green every single day now and they can't do shit, right?
+
+14:07:33 --> 14:07:35
+Tshari Yancey: Thank you.
+
+14:07:38 --> 14:07:40
+Tshari Yancey: Yay.
+
+14:07:41 --> 14:07:51
+Tshari Yancey: Yeah, no, and it's not right like It's not right, Sam. And there are things you can do to like, you know, yeah.
+
+14:07:45 --> 14:07:47
+David Smith: Good stuff.
+
+14:07:47 --> 14:07:49
+David Smith: I know it is.
+
+14:07:50 --> 14:07:53
+David Smith: That's right. Yeah, yeah.
+
+14:07:51 --> 14:07:57
+Tshari Yancey: Because they — yeah, they can't. They can't do that. They can't do that.
+
+14:07:53 --> 14:07:55
+David Smith: Okay.
+
+14:07:55 --> 14:07:56
+David Smith: Yes.
+
+14:07:56 --> 14:07:59
+David Smith: But how about you? How are you doing?
+
+14:07:59 --> 14:08:03
+Tshari Yancey: Um, work has been annoying, um…
+
+14:08:03 --> 14:08:06
+Tshari Yancey: I just got my coat stolen. That was the thing.
+
+14:08:03 --> 14:08:11
+David Smith: Oh, yeah. Oh, I'm very sorry. Is there any way that you can get it back or?
+
+14:08:07 --> 14:08:08
+Tshari Yancey: It's okay.
+
+14:08:10 --> 14:08:18
+Tshari Yancey: Now, I went to the bar. I complained. I'm waiting to hear back to see what the procedure was.
+
+14:08:12 --> 14:08:13
+David Smith: uh…
+
+14:08:15 --> 14:08:25
+David Smith: That's… yeah, yeah, just with personal stuff, you never want to bring it to… to work, because things get stolen, but…
+
+14:08:24 --> 14:08:30
+Tshari Yancey: Yeah, but it was my coat. Like, you know, I came to work with my coat on. I was like…
+
+14:08:28 --> 14:08:45
+David Smith: Okay. Same thing with my omen. Have a good one. Okay, I will see your portfolio and do those changes and optimize it. Okay, the same thing with my laptop. You know, my boss demanded me that we need your laptop. I'm like, no, they want to practice with with my laptop.
+
+14:08:45 --> 14:08:54
+David Smith: with it in my classroom, otherwise, no. That's right, I mean… Yes, you know what happened last time? They poured orange shoes, and, you know, a laptop survived.
+
+14:08:48 --> 14:08:50
+Tshari Yancey: Yeah. Yeah.
+
+14:08:55 --> 14:08:56
+David Smith: Not…
+
+14:08:55 --> 14:09:02
+Tshari Yancey: But still, it's your personal belongings, and they can't say, oh, they're not reliable. It's bullshit.
+
+14:08:57 --> 14:09:00
+David Smith: Yeah, my laptop. Yeah.
+
+14:09:00 --> 14:09:09
+David Smith: Yeah, this is the thing I'm stuck with right now. I'm stuck with a computer and a separate keyboard.
+
+14:09:08 --> 14:09:12
+Tshari Yancey: Lord. How do you like it? You don't like it? Do you like it or no?
+
+14:09:09 --> 14:09:11
+David Smith: And, like, I guess…
+
+14:09:11 --> 14:09:27
+David Smith: No, because this computer's keyboard does not work and it's not fast, right? I had to clean out a lot of junk in order to move it, in order to get it to move again. Uh, my, my computer spent like maybe the first two weeks of October inside a, uh.
+
+14:09:16 --> 14:09:17
+Tshari Yancey: Okay.
+
+14:09:21 --> 14:09:22
+Tshari Yancey: Yeah.
+
+14:09:27 --> 14:09:28
+David Smith: Computer shop.
+
+14:09:28 --> 14:09:30
+David Smith: And…
+
+14:09:29 --> 14:09:31
+Tshari Yancey: Oh god, sorry, damn.
+
+14:09:30 --> 14:09:38
+David Smith: Yeah, and then I got it back, but they didn't clean underneath the keys, and one of my keys is missing, and I'm trying to get the replacement key.
+
+14:09:38 --> 14:09:41
+David Smith: And the gel as well. One of the gel.
+
+14:09:38 --> 14:09:43
+Tshari Yancey: Did they, when they were cleaning it, did they take it or just they were?
+
+14:09:42 --> 14:09:56
+David Smith: they took everything apart, but they didn't take the keyboard apart. They broke one of my keys. One of my keys has a… inside the gel padding, there's a crack in it, and I'm trying to find a replacement, but none of the websites have it, so…
+
+14:09:48 --> 14:09:49
+Tshari Yancey: Oh.
+
+14:09:56 --> 14:10:04
+Tshari Yancey: Yeah, no, I mean, I wouldn't. Did you ask them, like, maybe if they can, like, compensate you to replace that?
+
+14:09:57 --> 14:10:00
+David Smith: Yeah, it's a disaster.
+
+14:10:00 --> 14:10:02
+David Smith: Prepare.
+
+14:10:02 --> 14:10:11
+David Smith: No, unfortunately… I'm not… I'm never giving my laptop back again. They said the only way is to rip up your whole keyboard, which is already functioning.
+
+14:10:11 --> 14:10:12
+Tshari Yancey: Oh, yeah.
+
+14:10:11 --> 14:10:17
+David Smith: Which is going to be another $80 and another $100 for installation. I don't get paid much.
+
+14:10:17 --> 14:10:19
+Tshari Yancey: Yeah, I get you, I get you.
+
+14:10:18 --> 14:10:27
+David Smith: Yeah, no. Lesson learned, right? Never bring your personal things to work because you never know what happens.
+
+14:10:19 --> 14:10:22
+Tshari Yancey: Oh, man. So…
+
+14:10:22 --> 14:10:23
+Tshari Yancey: Okay.
+
+14:10:27 --> 14:10:33
+Tshari Yancey: Yeah, that, yeah, no, they, they tell us to, like, don't bring any, like, like, right, no laptops or nothing like that.
+
+14:10:29 --> 14:10:38
+David Smith: Have you ever seen that one clip where Batman — Yeah. You're Usher right now, right?
+
+14:10:33 --> 14:10:34
+Tshari Yancey: Yes, yeah.
+
+14:10:35 --> 14:10:36
+Tshari Yancey: It's…
+
+14:10:37 --> 14:10:42
+Tshari Yancey: Yeah, ushering in, um, audio engineer at the Bell House, but, like, yeah.
+
+14:10:39 --> 14:10:40
+David Smith: So…
+
+14:10:41 --> 14:10:46
+David Smith: That's cool though. That at least sounds better than my job.
+
+14:10:45 --> 14:10:58
+Tshari Yancey: It's, it's really not, Sam, you just have… It's not, no, I mean, the Bell House is cool, um, but the Barclays Center is not really that good, like, that's, that's where I got my folks doing that.
+
+14:10:47 --> 14:10:49
+David Smith: It's not?
+
+14:10:49 --> 14:10:51
+David Smith: You got it.
+
+14:10:52 --> 14:10:54
+David Smith: Doesn't lose their claw.
+
+14:10:55 --> 14:10:57
+David Smith: Well, yeah.
+
+14:10:57 --> 14:11:01
+David Smith: The Barclay is Local 4, though, isn't it?
+
+14:11:02 --> 14:11:04
+Tshari Yancey: local…
+
+14:11:03 --> 14:11:06
+David Smith: Four. Four stage now.
+
+14:11:05 --> 14:11:07
+Tshari Yancey: Yes.
+
+14:11:07 --> 14:11:11
+Tshari Yancey: It's, but it's, but it's not a good, it's not a good work environment.
+
+14:11:09 --> 14:11:11
+David Smith: Okay.
+
+14:11:11 --> 14:11:17
+David Smith: No, I would agree. But it looks good on the resume.
+
+14:11:16 --> 14:11:19
+Tshari Yancey: Yeah, it looks good on the resume, but…
+
+14:11:18 --> 14:11:20
+David Smith: Oh, sorry.
+
+14:11:20 --> 14:11:22
+Tshari Yancey: It's just really not good.
+
+14:11:21 --> 14:11:36
+David Smith: No, I get it. Okay, so I think we have what we need, right? We did the to-do. We know what you're doing. I'm going to stop my share.
+
+14:11:25 --> 14:11:26
+Tshari Yancey: Okay.
+
+14:11:31 --> 14:11:33
+Tshari Yancey: Here.
+
+14:11:33 --> 14:11:34
+Tshari Yancey: Yeah.
+
+14:11:37 --> 14:11:42
+Tshari Yancey: Yeah, unless Sam wants to communicate something with me before we go.
+
+14:11:40 --> 14:11:55
+David Smith: Yeah, well, I'm working on the public website right now for Professor Smith. So I've been caught up with work, so I haven't had a chance, but I'm catching up. Yeah. And then what we'll do in January is we'll start.
+
+14:11:51 --> 14:11:53
+Tshari Yancey: Yep, yeah.
+
+14:11:55 --> 14:12:03
+David Smith: The fall is always exploratory, play, experiment, speculate, think of ideas.
+
+14:12:03 --> 14:12:14
+David Smith: pedal hits the metal in January, we're gonna start working and assign very specific tasks, because we have a… we have a production to deliver in the end of April, or whenever it is, right? Yeah, sounds good.
+
+14:12:13 --> 14:12:14
+Tshari Yancey: the…
+
+14:12:14 --> 14:12:16
+David Smith: So I'm just.
+
+14:12:14 --> 14:12:18
+Tshari Yancey: Also, I do, Sam, if we can work on the, um…
+
+14:12:18 --> 14:12:20
+David Smith: Oh, number 30.
+
+14:12:19 --> 14:12:23
+Tshari Yancey: The, uh, the merch stuff, too? Like, I know you…
+
+14:12:21 --> 14:12:31
+David Smith: Yeah, yeah, yeah, I actually have a bunch of ideas. I'm planning, uh, this will be possible if we can get, like, if we can actually make.
+
+14:12:31 --> 14:12:38
+David Smith: things from hats to shirts, but then one of the things that I like to do is, you know, people like limited items.
+
+14:12:38 --> 14:12:44
+David Smith: So… but what good is a limited item if you can't use it? So… so, like, I actually, um…
+
+14:12:38 --> 14:12:39
+Tshari Yancey: Yeah.
+
+14:12:44 --> 14:13:04
+David Smith: I went to an attraction a long time ago, and it gave me this. And basically, there's a chip in here that you can interact with the exhibit. Oh, I see, yeah. So you just… so like Gulliver's Gate, you go and… you're like a giant, and there's, like, a lot of different attractions.
+
+14:12:57 --> 14:12:59
+Tshari Yancey: Oh, yeah.
+
+14:13:04 --> 14:13:17
+David Smith: and you just put your key in, and you turn it, and it's gonna make the attractions light up, and that kind of stuff. So I was wondering if we could create something similar, like a key, or maybe, uh…
+
+14:13:10 --> 14:13:12
+Tshari Yancey: Then you should…
+
+14:13:12 --> 14:13:13
+Tshari Yancey: Yeah.
+
+14:13:16 --> 14:13:17
+Tshari Yancey: Arrow.
+
+14:13:17 --> 14:13:20
+David Smith: Anything that we can do like.
+
+14:13:19 --> 14:13:20
+Tshari Yancey: Hmm.
+
+14:13:20 --> 14:13:35
+David Smith: Yes, different colored arrows, and then… It makes sense, it's the archer's tail. And then we put, like, chips in these, and then we can scan it, and it would take you to a simulation where you can use this to interact with the simulation. It might… It's gonna be very fun.
+
+14:13:20 --> 14:13:24
+Tshari Yancey: Good. I guess.
+
+14:13:25 --> 14:13:26
+Tshari Yancey: Yes.
+
+14:13:31 --> 14:13:32
+Tshari Yancey: Yes.
+
+14:13:32 --> 14:13:39
+Tshari Yancey: Or what about, right, can we do it to link to the simulation website and the World Anvil?
+
+14:13:36 --> 14:13:43
+David Smith: Yes. We could. We could.
+
+14:13:39 --> 14:13:40
+Tshari Yancey: Biggie?
+
+14:13:40 --> 14:13:45
+Tshari Yancey: Or can you link the World Anvil to your simulation site?
+
+14:13:44 --> 14:13:47
+David Smith: Yeah, I could do that.
+
+14:13:46 --> 14:13:48
+Tshari Yancey: Okay, and then…
+
+14:13:47 --> 14:13:50
+David Smith: I could do that, yeah. Actually, bro.
+
+14:13:49 --> 14:13:53
+Tshari Yancey: And then, right, and then people can just go, like, through there.
+
+14:13:51 --> 14:13:58
+David Smith: So I'll go explore, like, maybe I can put an extra button that says explore our characters, and then it'll just take you to World Anvil.
+
+14:13:57 --> 14:14:07
+Tshari Yancey: Yes. So, okay, so what if we, right, we build arrows like this key, can we use a 3D printer?
+
+14:13:58 --> 14:14:00
+David Smith: Yes.
+
+14:14:06 --> 14:14:23
+David Smith: I was wondering if we could order them online, like, make them have legitimate materials rather than, like, because some people don't like 3D printed stuff. They want to have, like, something metal, something genuine.
+
+14:14:07 --> 14:14:08
+Tshari Yancey: the.
+
+14:14:20 --> 14:14:22
+Tshari Yancey: Right.
+
+14:14:22 --> 14:14:27
+Tshari Yancey: But how about we put the, how about we put a code on it?
+
+14:14:25 --> 14:14:33
+David Smith: It's simple. We ask them to engrave the codon on the QR code.
+
+14:14:31 --> 14:14:33
+Tshari Yancey: Okay.
+
+14:14:33 --> 14:14:44
+David Smith: And then… and then, uh, you can scan the QR code, and it will take you somewhere. But the… That's true, you could… you could just have the key… have a QR code on it. So it could be anything. It could be a button…
+
+14:14:44 --> 14:14:50
+David Smith: It could be anything, right? As long as there's a QR code that you can put in front of a camera.
+
+14:14:50 --> 14:15:05
+David Smith: that takes you to the site, or you point your phone at it, it takes you to the site. So… But that's… I think… I'm actually looking into the merch that we can sell, because if we sell merch, it makes us more legit as well.
+
+14:15:05 --> 14:15:17
+David Smith: And also, limited items, a lot of people are probably gonna buy it. Like, we don't… we don't have to overspend at the same time. We get our money's worth. I think we need an online game.
+
+14:15:14 --> 14:15:15
+Tshari Yancey: Yeah.
+
+14:15:17 --> 14:15:38
+David Smith: Yeah, we could work on that. Well, I'm trying to think about how do you drop people to it? Because you're only going to buy merch if you care about it. And if no one has ever seen the show or, you know, or we have 12 people come, is it worth buying merch? Because 12 people, one person may buy something. So the idea is that if we're dealing with this, we want to think about merch in terms of.
+
+14:15:38 --> 14:15:42
+David Smith: And that's how our distribution works. So.
+
+14:15:41 --> 14:15:51
+Tshari Yancey: Well, then that's a… well, since you brought up a game, um, I know Sam has his game, and then what about if we create another game based on the archers of…
+
+14:15:44 --> 14:15:46
+David Smith: Good. Don't care about.
+
+14:15:46 --> 14:15:47
+David Smith: Right.
+
+14:15:49 --> 14:15:53
+David Smith: Sure. We could. No, no.
+
+14:15:51 --> 14:15:57
+Tshari Yancey: And it's like… and it's, like, in the… in the font of, like, the… you know, the old Mario and Sonic?
+
+14:15:57 --> 14:16:02
+David Smith: Yeah. Yeah, arcade, like side shooter, I mean side.
+
+14:16:01 --> 14:16:03
+Tshari Yancey: Yeah.
+
+14:16:02 --> 14:16:18
+David Smith: What are they called? Mango thrower, maybe? Like, like, like you, you, you, like, like you just splat, like, uh, targets or something. Uh, well, yeah, you could build a game of different vignettes for each of the scenes that we've already done. So you could have the dragon battle.
+
+14:16:04 --> 14:16:07
+Tshari Yancey: Yes, yes, something, something like that.
+
+14:16:10 --> 14:16:12
+Tshari Yancey: Exactly.
+
+14:16:18 --> 14:16:34
+David Smith: Yeah. You could have the Jonacharia. I don't know. I mean, you know, we'd have to think about what they are. Or maybe an epic dragon battle in the sea. And then you have like merch that is a dragon key that takes you to the ship.
+
+14:16:34 --> 14:16:51
+David Smith: Yeah. Right. But people need to buy into the world. So how do they buy into the world? You buy into Harry Potter because you read the books. You buy into Star Wars because, you know, you saw the movies. You do, you know, all of these, all of these types of, they're marketable.
+
+14:16:51 --> 14:17:07
+David Smith: Because people have bought into the characters or things. So that's… that's the deal. You know, how do we put this into another environment? And I'm thinking more and more that we want stuff to be interactive, so the whole idea of fictive universes, add to the universe.
+
+14:17:07 --> 14:17:27
+David Smith: You know, here's another show, here's a book. We don't know how you get past that, but then there needs to be some kind of a social marketing. And I like the idea of having some merch available. I'm just not sure yet how much merch we can sell. We just have a limited amount. We do a testing amount this year.
+
+14:17:27 --> 14:17:28
+Tshari Yancey: Excuse me.
+
+14:17:27 --> 14:17:32
+David Smith: Enough that we, here are some types of merge. Yeah. Yeah.
+
+14:17:31 --> 14:17:35
+Tshari Yancey: Can you guys, can you guys like write that, write this down?
+
+14:17:34 --> 14:17:38
+David Smith: Yeah, we can. We can.
+
+14:17:35 --> 14:17:37
+Tshari Yancey: Like, yeah, so, yeah.
+
+14:17:37 --> 14:17:39
+Tshari Yancey: Video game…
+
+14:17:39 --> 14:17:44
+David Smith: Hold on one sec. Video game and merch. That'll be like, yes.
+
+14:17:41 --> 14:17:46
+Tshari Yancey: Yes, and specifically the merch with the app.
+
+14:17:45 --> 14:17:46
+David Smith: up.
+
+14:17:46 --> 14:18:02
+David Smith: I was also researching into sensory things that we put into the show. And I was looking at fog machines for a little bit. I found that the flaw is that whenever you disperse a fog machine.
+
+14:17:47 --> 14:17:48
+Tshari Yancey: Bye.
+
+14:18:02 --> 14:18:22
+David Smith: the smoke goes up, and then it'll block the view. And there's actually a way to solve it. We take one of, um… Professor Smith has one of these large containers, right, that he's, like, holding things in, and some guy decided it was a good idea to cut a hole in it. He put, like, a little grate for the fog machine to rest on.
+
+14:18:13 --> 14:18:15
+Tshari Yancey: Mm-hmm.
+
+14:18:22 --> 14:18:38
+David Smith: And, and all the fog will basically go into that one tube. That one tube is like a slide and it'll redirect the fog. So it will not be going into the sky. It will just be going onto the floor. And you can do it for like scenes like the ocean. It will have smoke.
+
+14:18:36 --> 14:18:38
+Tshari Yancey: Yes.
+
+14:18:38 --> 14:18:53
+David Smith: And then we will also have maybe… Yeah, you have to put it through a chiller if you want it to stay on the ground. So what you do is you blow it over, like, dry ice or something like that, and then it becomes cold, and then it's colder than the air, so when it comes out, it stays on the ground.
+
+14:18:46 --> 14:18:47
+Tshari Yancey: Okay.
+
+14:18:53 --> 14:19:01
+David Smith: I mean, what we would do is we would talk to fog people. You know, what is the type of effect we want? Because sometimes you just want some haze in the air.
+
+14:18:56 --> 14:18:58
+Tshari Yancey: Right, yeah.
+
+14:19:01 --> 14:19:10
+Tshari Yancey: But no, yeah, exactly. The more interactive we can make the room is better, like we're saying, decorations of the forest too.
+
+14:19:01 --> 14:19:03
+David Smith: You just want to see the light beams, right?
+
+14:19:10 --> 14:19:13
+Tshari Yancey: We can have that hanging up. That's another thing.
+
+14:19:11 --> 14:19:29
+David Smith: or perhaps we can have the arrows interact with the lights as well. Because… because I've seen, like, at the, uh, at, like, concerts, the people get the wristband, and then the wristband lights up during the show, and after the show, it becomes, like, a souvenir they could take home.
+
+14:19:30 --> 14:19:40
+David Smith: Same thing we can do with, like, the merch, and have whatever they're holding do something during the show. And they get to keep it once it's done.
+
+14:19:32 --> 14:19:33
+Tshari Yancey: Okay.
+
+14:19:40 --> 14:19:44
+David Smith: That would be fun to watch.
+
+14:19:42 --> 14:19:47
+Tshari Yancey: Yeah. And that's what, yeah, that'll be, yeah, I'm definitely all down for that.
+
+14:19:47 --> 14:19:51
+Tshari Yancey: The merge, the room, um…
+
+14:19:53 --> 14:20:00
+David Smith: You're just working on that for the time being, so… Yeah, okay, so I just annotated the merch ideas that we've talked about.
+
+14:20:01 --> 14:20:06
+Tshari Yancey: And the, the, um, the, oh my god, I just forgot.
+
+14:20:06 --> 14:20:10
+David Smith: Uh, yeah, so we're talking about merge, so they're suggesting, uh.
+
+14:20:08 --> 14:20:09
+Tshari Yancey: Okay.
+
+14:20:10 --> 14:20:22
+David Smith: Uh, let's see, mentioned so far, t-shirts were explicitly brought up, little puppet kits, hand puppet kits, pins, buttons, badges, hats, arrow-themed merch.
+
+14:20:22 --> 14:20:26
+David Smith: because of the Archer's Journey, interactive merch.
+
+14:20:23 --> 14:20:27
+Tshari Yancey: With QR code specifically, yes.
+
+14:20:26 --> 14:20:33
+David Smith: Like a key or arrow with a chip or QR code that links to a simulation site, a limited edition merch.
+
+14:20:33 --> 14:20:35
+Tshari Yancey: Video game.
+
+14:20:33 --> 14:20:35
+David Smith: Uh…
+
+14:20:35 --> 14:20:36
+Tshari Yancey: Video game.
+
+14:20:35 --> 14:20:39
+David Smith: Uh, video games, yeah, okay.
+
+14:20:39 --> 14:20:42
+David Smith: Let's see. And then connect merch to world lore.
+
+14:20:42 --> 14:20:53
+David Smith: Possible tie-ins. Discuss linking merch to the simulation website and World Anvil pages. Possible games. So it's there.
+
+14:20:51 --> 14:20:56
+Tshari Yancey: And room, room, um, room aesthetic, or room, um…
+
+14:20:55 --> 14:20:58
+David Smith: You know. Yeah.
+
+14:20:57 --> 14:20:59
+Tshari Yancey: Interactive.
+
+14:20:58 --> 14:21:02
+David Smith: Yeah, interactive merchandise.
+
+14:20:59 --> 14:21:00
+Tshari Yancey: or of…
+
+14:21:02 --> 14:21:12
+David Smith: And they suggest arrow collectible with QR code, mini puppet kit, a show t-shirt, and some pins is maybe places to start.
+
+14:21:12 --> 14:21:19
+David Smith: social media interest ideas. So here's some ideas about how to how to get.
+
+14:21:20 --> 14:21:37
+David Smith: uh… to build a fan base, right? Because we're thinking above and beyond the Shadow Puppet theater, we're thinking about the larger universe that we want to bolt people in, because if they buy into the larger universe, and they say, oh, you want to go see a Shadow Puppet show, then they're already tied in, sort of.
+
+14:21:22 --> 14:21:24
+Tshari Yancey: Good.
+
+14:21:37 --> 14:21:48
+Tshari Yancey: Right. And I'm not… I'm not too good at, like, social media promotion, so that's why I was like, can we get, like, maybe a… an intern from, um… we have…
+
+14:21:47 --> 14:21:52
+David Smith: Yeah, we get some comd people or something like that to develop social media.
+
+14:21:49 --> 14:21:50
+Tshari Yancey: Okay.
+
+14:21:54 --> 14:21:56
+David Smith: Yeah, okay, so.
+
+14:21:55 --> 14:21:59
+Tshari Yancey: Of course they are. But social media, like from just —.
+
+14:21:59 --> 14:22:02
+David Smith: Am I familiar with it?
+
+14:21:59 --> 14:22:00
+Tshari Yancey: Um, okay.
+
+14:22:00 --> 14:22:05
+Tshari Yancey: Like, no, no, like just promotion and like marketing for.
+
+14:22:06 --> 14:22:23
+David Smith: Like, I do know a little bit. I do know a little bit of setting up stuff, because… What I know, what I know is that if you don't feed the beast, it goes away. So if you have social media, we have to generate some way of continually feeding.
+
+14:22:09 --> 14:22:10
+Tshari Yancey: Okay.
+
+14:22:23 --> 14:22:31
+David Smith: our social media feed. And that means we need lots of things that we can continue to post up.
+
+14:22:26 --> 14:22:27
+Tshari Yancey: Yeah.
+
+14:22:31 --> 14:22:48
+David Smith: And we recognize that there's a big group of people that don't want to have anything to do with AI. So we need non-AI as well as other types of AI that can be posted on the feed so that it's always, always something is coming along.
+
+14:22:47 --> 14:22:50
+Tshari Yancey: Algorithmic, yeah, algorithm.
+
+14:22:48 --> 14:22:56
+David Smith: Which means that we need to develop some AI workflows to auto generate stuff for us when we don't have stuff.
+
+14:22:56 --> 14:23:14
+David Smith: Um, but I also have a bunch of people that are doing videos, so they're gonna start going into the video, um, material and start to come up with shorts. You know, I think 30 seconds, 1 minute, you know, oh, here's Tashari doing voiceover, and people are making fun of her, you know, it's, you know what I'm saying?
+
+14:23:06 --> 14:23:07
+Tshari Yancey: Yes.
+
+14:23:12 --> 14:23:19
+Tshari Yancey: Yeah, yeah, yeah. Yeah, yeah, yeah. No, no, no. That's engagement. Yeah, yeah. It's engagement.
+
+14:23:14 --> 14:23:17
+David Smith: But, you know, so, you know, in the…
+
+14:23:17 --> 14:23:24
+David Smith: Exactly. It's just another thing, another thing, another thing. Oh, and then here's a promotion. You want to buy a pin.
+
+14:23:24 --> 14:23:25
+Tshari Yancey: Yeah.
+
+14:23:24 --> 14:23:34
+David Smith: Or you want to contribute to our story, right? We're looking for people to add ideas. So we want to think about that particular type of a structure as well.
+
+14:23:34 --> 14:23:35
+Tshari Yancey: Yeah.
+
+14:23:35 --> 14:23:47
+David Smith: Okay, so I just did some summaries and some things like that. They might flow to you directly, Tashari, since you're on the Zoom. I think I have it set up so that any summary or thing shares.
+
+14:23:47 --> 14:23:48
+Tshari Yancey: Thank you.
+
+14:23:47 --> 14:23:51
+David Smith: But, uh, I also have the, um…
+
+14:23:51 --> 14:23:57
+David Smith: I have the, uh… all the key points of the meeting and stuff, I'll get that to you.
+
+14:23:57 --> 14:24:00
+David Smith: And yeah, that's what I have for now.
+
+14:24:00 --> 14:24:02
+Tshari Yancey: Yeah, we would be, um…
+
+14:24:01 --> 14:24:12
+David Smith: Anything else at the moment, or… Um, yeah, just, just, uh, we have to find a way to print out the merch, and that's it. I think we're all good. Yeah, that's already on the to-do. Yeah. Okay.
+
+14:24:11 --> 14:24:16
+Tshari Yancey: Anything else? Like, anybody else? Maybe Gabe? No?
+
+14:24:16 --> 14:24:27
+David Smith: I think we're good. I mean, I'm good. Well, Gabe, uh, and I actually did build something last week with the, with the shadow puppet, um… I'll show it briefly before we end.
+
+14:24:16 --> 14:24:17
+Tshari Yancey: Before.
+
+14:24:27 --> 14:24:30
+David Smith: You've got like a, mm-hmm.
+
+14:24:30 --> 14:24:39
+David Smith: Low box, right? And this box. It's just a frame. It's one of the green, you know, the green box frame.
+
+14:24:33 --> 14:24:35
+Tshari Yancey: Cool.
+
+14:24:38 --> 14:24:39
+Tshari Yancey: Yes.
+
+14:24:39 --> 14:24:54
+David Smith: Yeah. So, got the green box, right? And we were thinking about creating an immersive, uh, immersive 3D experience where we can project the, uh, the world that we made into here.
+
+14:24:53 --> 14:24:55
+Tshari Yancey: Okay.
+
+14:24:54 --> 14:24:59
+David Smith: Yeah. And then you put your head up in it?
+
+14:24:55 --> 14:24:56
+Tshari Yancey: Sorry.
+
+14:24:59 --> 14:25:12
+David Smith: Or maybe a small puppet, or vignette, or something. No, I'm thinking it could be interesting if… Or you put a head in, it could be a fishbowl. No, yeah, you put your head in, and then we're projecting on all the sides. That's your little mini-mini…
+
+14:25:12 --> 14:25:21
+David Smith: Yeah, and then you can look around. That would be really cool. And then I like the idea of making the tiny… I've said it before, the tiny triptych, which the brothers come across…
+
+14:25:14 --> 14:25:16
+Tshari Yancey: Yeah, yeah.
+
+14:25:21 --> 14:25:29
+David Smith: to see a play about themselves, you know, or something. They see the Mango Merchants or something. Anyway.
+
+14:25:24 --> 14:25:25
+Tshari Yancey: Yeah.
+
+14:25:28 --> 14:25:36
+Tshari Yancey: I think that can be, um, that can be, like, the outro, you know, the movies when the credits finish, and then they, like, pop back up, and like, oh…
+
+14:25:33 --> 14:25:34
+David Smith: Mm-hmm.
+
+14:25:36 --> 14:25:38
+Tshari Yancey: What's going on? Like, you know, yeah.
+
+14:25:37 --> 14:25:54
+David Smith: Or it's embedded in one of their journeys as they're wandering around, right? I mean, it happens later, and okay, we're now accomplished archers, we're on a mission, we're going through this town, we have to save the princess, I don't know, whatever it is, and they run into these minstrels doing a show.
+
+14:25:46 --> 14:25:47
+Tshari Yancey: There.
+
+14:25:54 --> 14:26:03
+David Smith: It's just something. And it happens to be their exact story. They just don't recognize it's their story. And then they say it's stupid. I just think it's funny.
+
+14:25:54 --> 14:25:55
+Tshari Yancey: Yeah.
+
+14:25:55 --> 14:25:57
+Tshari Yancey: Oh, yeah.
+
+14:26:00 --> 14:26:04
+Tshari Yancey: Yeah, like a little funny. Yeah.
+
+14:26:03 --> 14:26:06
+David Smith: You know, look at those idiots.
+
+14:26:04 --> 14:26:08
+Tshari Yancey: Now, actually, I'm going to write that down. I'm going to write that down.
+
+14:26:08 --> 14:26:10
+Tshari Yancey: What do I do now?
+
+14:26:10 --> 14:26:12
+Tshari Yancey: I'm going to write that down.
+
+14:26:12 --> 14:26:13
+David Smith: Work.
+
+14:26:13 --> 14:26:14
+David Smith: from this point.
+
+14:26:15 --> 14:26:19
+David Smith: So that's why you have this other keyboard. I get it. Yeah.
+
+14:26:19 --> 14:26:35
+David Smith: So you're just running around. Is that Bluetooth or? It's USB. So you have to patch it in. Yeah. It makes it safer. I'm actually trying to fix my laptop right now. It's operational, but some of the keys still have juice in them.
+
+14:26:35 --> 14:26:51
+David Smith: I'm trying to get it out, and one of the keys went missing. Yeah, I know that. And one of my keys, actually, the gel underneath the key has a crack in it. So I can't — like, it's not sinking as — Enough to closure.
+
+14:26:51 --> 14:27:05
+David Smith: Yeah, it's like rock hard. Yeah. Yeah, it sucks. So I just went to AliExpress to buy some stuff. It's not. But I'm trying to find a gel replacement.
+
+14:27:06 --> 14:27:17
+David Smith: There's gotta be a DIY video on that somewhere. Like, I called some computer clinics, and they said, uh, hey, we can replace it for you, uh, but it has to be the whole keyboard. I'm like, what?
+
+14:27:17 --> 14:27:19
+Tshari Yancey: Okay.
+
+14:27:17 --> 14:27:20
+David Smith: My keyboard works.
+
+14:27:19 --> 14:27:23
+Tshari Yancey: I think we got everything. One more thing before you leave, where is the…
+
+14:27:23 --> 14:27:27
+Tshari Yancey: What's the transcript gonna be to this meeting?
+
+14:27:27 --> 14:27:32
+David Smith: Uh, the transcript I will put into…
+
+14:27:32 --> 14:27:35
+David Smith: Um, minutes…
+
+14:27:35 --> 14:27:38
+David Smith: And let me find a place for it.
+
+14:27:45 --> 14:27:48
+David Smith: Oh, I wanted to save that. Let me bring it up.
+
+14:27:48 --> 14:27:50
+David Smith: sites.
+
+14:27:52 --> 14:27:53
+David Smith: You're welcome.
+
+14:27:53 --> 14:27:55
+David Smith: That's so good.
+
+14:27:55 --> 14:28:00
+David Smith: Oh, that's the wrong one.
+
+14:28:00 --> 14:28:02
+David Smith: Oh, hmm.
+
+14:28:03 --> 14:28:08
+David Smith: Uh, Shadow Puppet, and I'm gonna share, sorry, Tashari, I realized I'm being rude.
+
+14:28:08 --> 14:28:10
+Tshari Yancey: No, I mean, it's fine.
+
+14:28:08 --> 14:28:10
+David Smith: Hold on.
+
+14:28:10 --> 14:28:17
+David Smith: It's rude not to share what… I just think it's rude, so I'm gonna say it's rude. Okay, so, um…
+
+14:28:17 --> 14:28:23
+David Smith: I'm gonna do some cleanup here, but what I will do is I will…
+
+14:28:23 --> 14:28:24
+David Smith: under, uh…
+
+14:28:25 --> 14:28:28
+David Smith: Yeah, so I'm going to create a file.
+
+14:28:28 --> 14:28:30
+David Smith: New file.
+
+14:28:32 --> 14:28:34
+David Smith: Meetings.
+
+14:28:40 --> 14:28:44
+David Smith: Yeah, I just think that's all I need to do.
+
+14:28:46 --> 14:28:52
+David Smith: Okay, and so, in blended shadow puppet meetings…
+
+14:28:52 --> 14:29:05
+David Smith: I will put it. But I don't have it yet, so I can't put it up, but this is where I'll put it. I'll send you a link, and um… it should also… the summary and the transcript should show up.
+
+14:29:05 --> 14:29:14
+David Smith: Because that's the… that's the way I configured Zoom. I can't show Zoom, because Zoom doesn't think I ever want to show Zoom.
+
+14:29:14 --> 14:29:23
+David Smith: Anyway, that's where it will be. I'll make sure you get it. If you don't see it, send me an email or Discord or something, and I'll get it to you. I could also pop it on Dis.
+
+14:29:23 --> 14:29:25
+Tshari Yancey: Okay, yeah, yeah.
+
+14:29:24 --> 14:29:27
+David Smith: Or the link. I'll put the link on Discord.
+
+14:29:26 --> 14:29:33
+Tshari Yancey: Yeah, but I have everything down. I have my, um, you know, GitHub issue, so it's not too much yet.
+
+14:29:31 --> 14:29:34
+David Smith: Yep. Yep, I think we're good.
+
+14:29:33 --> 14:29:36
+Tshari Yancey: Okay. All right, guys.
+
+14:29:35 --> 14:29:42
+David Smith: Okay, Tashari, thanks. Good seeing you. If we don't talk, have a great Christmas holiday.
+
+14:29:40 --> 14:29:44
+Tshari Yancey: Yeah, same for you, New Year's, yes.
+
+14:29:42 --> 14:29:50
+David Smith: New Year's, all that, and we will pick this up again in January. Of course, I'm always available. Get in touch if you have any questions or anything.
+
+14:29:50 --> 14:29:54
+Tshari Yancey: Definitely. Okay. All right, Pam, Gabe, see you.
+
+14:29:51 --> 14:29:53
+David Smith: Okay.
+
+14:29:53 --> 14:29:57
+David Smith: Take care. Bye. Gabe left. Yeah.
+
+14:29:55 --> 14:29:56
+Tshari Yancey: Yes.
+
+14:29:59 --> 14:30:05
+David Smith: Oh, good stuff. Let me look at my AI notes.
+
+14:30:05 --> 14:30:08
+David Smith: So, yeah, that's all we need to catch up on. Right?
+
+14:30:10 --> 14:30:13
+David Smith: That's all we needed, yeah.
+
+14:30:14 --> 14:30:17
+David Smith: I'll try to find something soon.
+
+14:30:17 --> 14:30:21
+David Smith: Okay, I guess I'm saving it to Zoom Canvas.
+
+14:30:21 --> 14:30:23
+David Smith: Copy link.
+
+14:30:23 --> 14:30:25
+David Smith: When do you come back, Professor?
+
+14:30:25 --> 14:30:34
+David Smith: Me? I get back on the… I'll be here on the 11th. How are you? Nice to meet you. Good to see you. Nice to meet you.
+
+14:30:34 --> 14:30:52
+David Smith: How are things? Everything is going well so far. Good. We just won another hackathon, so… Congrats! I'm not surprised. What was the project? So, the project is about, um, how we can identify the water sources in coastal Bangladesh. Oh, okay. Which…
+
+14:30:52 --> 14:31:10
+David Smith: are not maternally safe. So women or become mothers. They need to drink water, which is less than 300, I think, milligrams per liter. But in Bangladesh they don't have the knowledge of it.
+
+14:31:10 --> 14:31:25
+David Smith: Oh, so they can go to the website. And everybody has a phone at least, which is something new in the world, right? Everybody or a village may share a phone, but everyone has access to some internet at some level.
+
+14:31:25 --> 14:31:33
+David Smith: That's great! So then they can… they go online, and… They check. They say, oh, this is bad, I'm gonna go over here, this is better. Yeah. Yeah.
+
+14:31:33 --> 14:31:44
+David Smith: Good. And it's useful. Yeah. It will save lives. Yeah. Or lengthen lives, I don't know. Yeah, at least it'll do something. Quality of life better. Yeah, yeah, yeah.
+
+14:31:44 --> 14:31:59
+David Smith: And then what you do is you develop your own water source that you charge only a small amount and everything directs to your water source. I mean, the organizer of the hackathon, they do initiatives like that. So we have created a feature like that too. So they can just.
+
+14:31:59 --> 14:32:04
+David Smith: Yeah. Developing your own water source. Based on our data.
+
+14:32:04 --> 14:32:08
+David Smith: Yeah, well, in Bangladesh, it's useful because you can't just assume that the tap.
+
+14:32:08 --> 14:32:17
+David Smith: You can't even assume there's a tap, I would imagine. Right, right, yeah, yeah. Like you have to go to the well, or… Yeah, something like that. Yeah. That's pretty cool. Yeah.
+
+14:32:18 --> 14:32:29
+David Smith: That's good. So you're finishing up. You must be close to the end of final projects and stuff like that. Yeah, I have two finals this Thursday after that.
+
+14:32:29 --> 14:32:37
+David Smith: I will try to start FWS in winter. Okay. If I can, that'll be better. Yeah, yeah, yeah, yeah. Yeah, yeah.
+
+14:32:37 --> 14:32:48
+David Smith: Yeah, because I know that you get a new tranche then, right? You're out. Because I have to keep putting nothing. You're there, but I'm still uploading…
+
+14:32:48 --> 14:32:50
+David Smith: Zero. Zero.
+
+14:32:50 --> 14:33:00
+David Smith: Yes. But, uh, yeah. We'll start as soon as possible and finish it up. Also, I had discussions with Javier. I think he's doing decent. He's doing fantastic.
+
+14:33:00 --> 14:33:17
+David Smith: And yeah, that's what I want to hear. Yeah. No, he's great. Yeah, I'm very impressed. So, and also Nauman, no money. He's out. He's out of money now too. But he did just did upload some stuff that I asked for. I haven't looked and seen what they are, but, you know, he's still moving forward. Yeah.
+
+14:33:17 --> 14:33:21
+David Smith: So do you have any updates regarding the trend?
+
+14:33:21 --> 14:33:36
+David Smith: It's a little mess. It's a mess right now. Yeah, I mean, even at the government level, even at the AVMI level. So we saw some money arrive here.
+
+14:33:36 --> 14:33:49
+David Smith: it's still tied exactly… like, at the moment, I can't even break it free to move it into other areas, so I can't even push it. I wanted to be able to say, let me take, like, $5,000 and put it into student salaries.
+
+14:33:49 --> 14:33:57
+David Smith: So anyway, that's what I'm working with now. This next year, I'm not sure. It looks like they're going to be spending.
+
+14:33:57 --> 14:34:07
+David Smith: 99% of their budget next year just on buying the actual simulation vehicle, which is 7 tons.
+
+14:34:07 --> 14:34:15
+David Smith: It has to sit on, like, a particular type of a cement slab with a certain amount, and so it's like…
+
+14:34:15 --> 14:34:32
+David Smith: this is expensive. So that's, like, eating up the entire year's budget. And then I think what we do is we rotate in the following year. So we have a proposal to do some small amount of work, but nothing is going to happen next year in terms of integration until they get the actual.
+
+14:34:32 --> 14:34:48
+David Smith: Real model in place. So we also found that in VI grade, there are no models of tracked vehicles. They only have models of cars, trucks.
+
+14:34:48 --> 14:34:52
+David Smith: Trains, but they don't have any like.
+
+14:34:52 --> 14:35:09
+David Smith: Snow shovels or, you know, I mean… You know, clearly they're not simulating tanks. They're designed for Detroit. They're designed for the automotive industry. But, you know, I think a snowmobile or, you know, an earth mover or something would have tracks, but they don't have any models, which means that…
+
+14:35:09 --> 14:35:27
+David Smith: We don't have the expertise to develop a track model because we're not that type of an engineer and there are other people. So before we can even start to simulate the way that the acoustical model will map into the track sounds, they need to provide us with a model that has tracks.
+
+14:35:27 --> 14:35:46
+David Smith: So we wait on that, you know? So this is sort of where we are. It's very frustrating, but it's an exciting project. We'll see what… we'll see what happens. No, see, I mean, this is maybe the biggest one in recent years, right? It's big, yeah. Yeah, yeah. Yeah, I mean, the only thing I've done larger is, uh, we… when we were doing…
+
+14:35:46 --> 14:35:51
+David Smith: Uh, real-time gestural control with Lucent, and uh…
+
+14:35:51 --> 14:35:54
+David Smith: And that was big because.
+
+14:35:54 --> 14:35:56
+David Smith: Lucent had a lot of money.
+
+14:35:56 --> 14:36:06
+David Smith: And then two years later, they went bankrupt. Because they were part of the big, uh, Bill spinoff. So, uh, Lucent used to be Bill Labs.
+
+14:36:06 --> 14:36:20
+David Smith: And then they split the big Ma bill, it was an antitrust thing, they split it into the mini bill, like the Atlantic region. And then they took Bell Labs, and they gave it to Lucent. So they had 35,000 patents.
+
+14:36:20 --> 14:36:44
+David Smith: that was their income was from the patents, and they're supposed to generate more patents. The problem is that you know, R&D is expensive, and they used to be able to pull stuff from. Oh, we'll we'll pull some of the proceeds from phone long distance calls, you know, or things like that, and they could move that to R&D. But now that they're smaller.
+
+14:36:44 --> 14:36:55
+David Smith: Lucent no longer had that extra cushion, which really put Bell Labs at the top of the world, really, in terms of research… applied research institutions.
+
+14:36:55 --> 14:37:11
+David Smith: And then that didn't happen. And then the upper administration did some really stupid things, like they put in a nine-hole golf course behind the Lucent at Murray Hills. They're really cool. I mean, I don't know who owns them now, but they're pyramids.
+
+14:37:11 --> 14:37:21
+David Smith: They're like four pyramid buildings, all like onyx black. It's all like upstate, up past West Point, I think, somewhere up there. Anyway.
+
+14:37:21 --> 14:37:31
+David Smith: But, uh, that was, uh, that was a pretty amazing place. Um, but then they went belly-up. Yeah. But, uh, anyway. But, you know, we got what we needed out of that.
+
+14:37:31 --> 14:37:38
+David Smith: So yeah, we look for more. I'm going to look for low hanging and medium hanging fruit next.
+
+14:37:38 --> 14:37:40
+David Smith: And, uh…
+
+14:37:40 --> 14:37:48
+David Smith: you know, there's there's money out there. Yeah, yeah. I mean, I told Javier that if he works well. I'll try to put him in.
+
+14:37:48 --> 14:37:50
+David Smith: Any of these. Yeah.
+
+14:37:50 --> 14:37:52
+David Smith: No, he's been working really well.
+
+14:37:52 --> 14:37:58
+David Smith: Yes. Yeah. He is. His deliverables are great. They work. He's doing the whole thing.
+
+14:37:58 --> 14:38:01
+David Smith: So he actually.
+
+14:38:01 --> 14:38:09
+David Smith: I didn't realize when I bought the first environmentals that they were just the sensors without the eval boards.
+
+14:38:09 --> 14:38:23
+David Smith: And so I was going, oh, my God. So I went and bought some eval boards. And then he went ahead and made some eval boards. He printed them, had them set up, bought the circuits, put them in, tested it. It worked.
+
+14:38:23 --> 14:38:31
+David Smith: So that's the next thing that he's working on is multiple sensors across an array.
+
+14:38:31 --> 14:38:53
+David Smith: So we can start to get a more distributed set of data. Yeah. Yeah, it's good. And then he's also working with a gyroscope. He did a thing with a gyroscope. You probably saw that. No, I didn't. Oh, it's pretty cool. It's put it on the wrist and it's a mouse. Oh, right, right, yeah. You may have seen that, right? I mean, it's a gyroscope. But it's actually more of an accelerometer because…
+
+14:38:53 --> 14:38:58
+David Smith: It wasn't really about the angle. It was about the.
+
+14:38:58 --> 14:39:07
+David Smith: Moving your hand and then it translated to some point on the raster. So, but, you know, good stuff. Yeah.
+
+14:39:08 --> 14:39:13
+David Smith: Great. So you are going to Vienna?
+
+14:39:13 --> 14:39:20
+David Smith: I'm going to Norway. Oh, yeah, you're talking, like, when are you coming back? I get back, I will be in this room on the 11th.
+
+14:39:20 --> 14:39:22
+David Smith: January. Of January.
+
+14:39:22 --> 14:39:36
+David Smith: I will be flying back on the 7th. Okay. I will be available via all the normal virtual channels and all this kind of stuff, so we can continue talking and planning and things. But the goal is that I hit here on the 11th, and I'm here pretty much…
+
+14:39:36 --> 14:39:53
+David Smith: through all of January, just working on a variety of, you know, all the different things. We have multiple projects. So it's a good time. And do you think that FWS starts at that point, or is it something… No, we can get started next week if we want to. Okay, so do…
+
+14:39:53 --> 14:40:10
+David Smith: does that mean that I… do I have to put out another ad that you apply for, or do… I think… I don't think so. We… you hired me for a whole year. Okay, yeah. Okay, good. So what we'll do is we'll just… we'll just hold off on that, and then we'll… we'll start…
+
+14:40:10 --> 14:40:21
+David Smith: Right around that. Yeah, and I think you heard Hassin graduated, Don, and now he's trying to get in, so… I know, well, he's not gonna be able to get FWS.
+
+14:40:21 --> 14:40:47
+David Smith: No, no, he told me that. Yeah, exactly. I mean, you know how he is. I know, because he said, send it. So Hazel writes back, and she says he can't. He's graduated. I said, sorry, you know we were just trying, and she wrote back. He was already told that. Yeah. But you know he's he doesn't. So he's going to try again and again and again. He's persistent. That's a superpower. It's a superpower of his that he can. Yeah.
+
+14:40:47 --> 14:40:52
+David Smith: You're a gentler person. No, yeah, I know. You know. I, yeah.
+
+14:40:52 --> 14:40:58
+David Smith: I know faculty who he tried to get something out of.
+
+14:40:58 --> 14:41:02
+David Smith: Even though the faculty wasn't so gentle, he kept trying and finally got it.
+
+14:41:02 --> 14:41:16
+David Smith: Yeah. That's the type of person he is. Wear them down, wear them down. Yeah, like, you, me, we are gentle with them, but, you know, there were times when the faculties were not good for them. Well, it's, you know, sometimes you end up burning bridges.
+
+14:41:16 --> 14:41:25
+David Smith: Yeah. And you know, it's so, you know, there are all sorts of different strategies. Yeah, yeah. My strategy is.
+
+14:41:25 --> 14:41:41
+David Smith: You know, if they if they don't want to do it voluntarily, then I'm not interested. Yeah, yeah, that's if they're doing it. Yeah. I mean, if they're if it feels if they feel like they're being forced to do it or I'm pressuring them, then I don't feel good. They don't feel good. I may have gotten it, but.
+
+14:41:41 --> 14:41:45
+David Smith: Am I going to get something the next time? No. So anyway.
+
+14:41:45 --> 14:41:47
+David Smith: You know.
+
+14:41:47 --> 14:41:55
+David Smith: Lots of different strategies, though. Lots of different personalities that are effective and work for that particular.
+
+14:41:55 --> 14:42:06
+David Smith: you know, set of options. Yeah. But, yeah. Yeah. It's good. So you're staying here, though, right? You're not… Yeah, I'm gonna stay here, maybe do some math practice, I have… Oh, I'm just thinking over the holidays.
+
+14:42:06 --> 14:42:18
+David Smith: Oh, yeah, yeah, yeah. You're here, you're not traveling. No, no, I'll be in the city, my cousin is coming, so we will cook and do whatever. It'll be fun, yeah. Yeah, it'll be fun, but in the city.
+
+14:42:18 --> 14:42:25
+David Smith: Yeah. Yeah. And is your cousin coming from over or is he. He's coming from PA. Oh, okay. Yeah.
+
+14:42:25 --> 14:42:43
+David Smith: Does he know the city? I mean, he was a New Yorker, he moved out… Okay, okay, so he's coming back, he's coming back, he knows what it is. Yeah, I mean, he bought two houses fully paid, then he decided that he doesn't want to be a renter ever again, even though he has to give up the amenities that…
+
+14:42:43 --> 14:42:46
+David Smith: New York offers anything. Yeah.
+
+14:42:46 --> 14:43:01
+David Smith: I mean, he has his point, Professor. Yeah, you know, there are people live all over the place, so… Yeah. Yeah, I love New York, but sometimes I hate New York. Why? Oh, you know, it's the traffic is down, and then some…
+
+14:43:01 --> 14:43:12
+David Smith: You know, homeless person vomits all over your shoes, and then, you know, everything is crammed together, and then they… it's… it's just the…
+
+14:43:12 --> 14:43:23
+David Smith: the, the, you know, just, there's times you just illustrate it, right? I get it, I get it, yeah. Yeah, it's that part. Yeah, we, we, we recently went to, um… I mean, I went to, not Hassan and his brother.
+
+14:43:23 --> 14:43:38
+David Smith: um, I went to PA, um, which… Central PA, and I saw new stuff like New York, the frustrating stuff, and I was like, man. Yeah. Everywhere, same thing. Yeah. Well, and there are other places. I know, uh…
+
+14:43:39 --> 14:43:42
+David Smith: Oh, where was it? Singapore?
+
+14:43:42 --> 14:43:48
+David Smith: It wasn't Singapore. Singapore is too well run. Anyway, one of the cities down in that area.
+
+14:43:48 --> 14:43:53
+David Smith: And people there carry portable toilets in their car.
+
+14:43:53 --> 14:43:59
+David Smith: Because the traffic is so bad that it may take you a day to get out of the city.
+
+14:44:00 --> 14:44:03
+David Smith: Can you tell me which country was it?
+
+14:44:05 --> 14:44:11
+David Smith: I just realized that we… I may not need to necessarily, uh…
+
+14:44:11 --> 14:44:16
+David Smith: Wait, what's this? One day to get out of the city. That's insane. I mean.

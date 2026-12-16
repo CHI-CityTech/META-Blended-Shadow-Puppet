@@ -1,11 +1,36 @@
 # Blended Shadow Puppet (BSP) Meta-Project
 
-**Blended Shadow Puppet (BSP)** is an expansive cross-disciplinary meta-project that explores shadow puppetry as its organizing principle.  Organized under the aegis of the [Center for Holistic Integration](https://sites.google.com/view/chi-citytech/home), which champions inclusivity, encourages contributions across all disciplines and viewpoints while respecting the autonomy of individual goals. BSP Projects span artistic, engineering, technological, narrative, and management activities, and create deliverables across participating disciplines.  Originating in an [initial production in Spring 2024](https://sites.google.com/view/citytech-ccsd/home/blended-shadow-puppet) that merged traditional Wayang Kulit Shadow performance with 21st century technology, the BSP meta-project also serves as a test bed to evaluate the [Balanced Blended Space framework](https://sites.google.com/view/balancedblendedspace/home) through the development of an open source Blended Reality Performance System. The project is rooted in the identification and respectful transformation of cultural and historical traditions, particularly those related to shadow puppetry, into new, imaginative narratives and creations. In order to ensure continuity across the many modalities, a major focus is the construction of a cohesive fictional world canon.  Students and faculty from all departments are invited to participate.
+**Blended Shadow Puppet (BSP)** is a cross-disciplinary meta-project connecting performance, game design, worldbuilding, fabrication, and blended-reality technology. This repository is its shared project index and working archive: use the map below to find materials, and follow the related-project links for work maintained elsewhere.
 
-[Spring 2025 Student Participants](https://github.com/CHI-CityTech/StudentResearch/wiki/2025-Spring-Researchers)   
-[Fall 2024 Student Participants](https://github.com/CHI-CityTech/Blended-Shadow-Puppet/blob/main/Team-members-2024-Fall.md)  
-[Fall 2024 Projects](https://github.com/CHI-CityTech/Blended-Shadow-Puppet/blob/main/Project-Activity-2024-Fall.md)  
-[Spring 2024 Digital Puppet templates and photographs](https://www.dropbox.com/scl/fo/7scjon5legivqvy4bbaat/h?rlkey=9bdykvv5l9jpui8s49vddvgho&dl=0)  
+## Related Projects
+
+BSP work connects to the broader Center for Holistic Integration and its blended-space research, as well as to related project repositories and world-canon resources.
+
+- [Center for Holistic Integration](https://sites.google.com/view/chi-citytech/home)
+- [Balanced Blended Space framework](https://sites.google.com/view/balancedblendedspace/home)
+- [Blended Reality Performance System](https://sites.google.com/view/balancedblendedspace/blended-reality-performance-system)
+- [Unreal BSP project repository](https://github.com/CHI-CityTech/Unreal-BSP)
+- [BSP world canon on World Anvil](https://www.worldanvil.com/w/testlantia-drdbsmith)
+
+## Repository Map
+
+Project materials are grouped by subject rather than by contributor. Team records preserve attribution; meeting minutes and semester activity belong under coordination.
+
+- [Lumbra](projects/lumbra/README.md): game concept, rules, pieces, and image assets
+- [Shadow Sports mechanics](projects/shadow-sports/ShadowSportGameMechanics.md)
+- [Virtual Shadow Puppet Environment asset documentation](projects/virtual-shadow-puppet-environment/docs/ImportingAssets.md)
+- [AI Puppet Control](projects/ai-puppet-control/README.md)
+- [Archer's Journey world lore](worldbuilding/archers-journey/README.md)
+- [Religion and Sports research](worldbuilding/research/Religion-and-Sports.md)
+- [Semester activity records](coordination/semesters/)
+- [Team records](coordination/team/)
+- [Meeting minutes and notes](coordination/meetings/README.md)
+
+Lumbra and the other BSP game materials currently live in this meta-project repository. If a game grows to need independent releases, issue tracking, or project administration, it can move to its own repository and remain linked here.
+
+## Meetings
+
+Store minutes and meeting notes in [coordination/meetings](coordination/meetings/README.md), using `YYYY-MM-DD-topic.md` filenames. Include attendees, discussion notes, decisions, and action items where applicable.
 
 ## BSP Project Activities Overview
 
